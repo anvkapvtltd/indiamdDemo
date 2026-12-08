@@ -5,6 +5,14 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Роботизированная замена коленного сустава в Индии | IndiaMD",
         "Hindistonda tizzani robotik almashtirish | IndiaMD"
     ],
+    "Robotic Total Knee Replacement (TKR) in India | IndiaMD": [
+        "Роботизированное тотальное эндопротезирование коленного сустава в Индии | IndiaMD",
+        "Hindistonda tizzani robot yordamida to‘liq protezlash | IndiaMD"
+    ],
+    "Robotic Total Knee Replacement (TKR) in India": [
+        "Роботизированное тотальное эндопротезирование коленного сустава (TKR) в Индии",
+        "Hindistonda tizzani robot yordamida to‘liq protezlash (TKR)"
+    ],
     "Precision-guided surgery": [
         "Операция с высокой точностью",
         "Yuqori aniqlikdagi operatsiya"
@@ -32,6 +40,18 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
     "Expected Implant Life": [
         "Ожидаемый срок службы импланта",
         "Implantning kutilayotgan xizmat muddati"
+    ],
+    "14–21 Days": [
+        "14–21 день",
+        "14–21 kun"
+    ],
+    "24–48 Hours": [
+        "24–48 часов",
+        "24–48 soat"
+    ],
+    "20+ Years": [
+        "Более 20 лет",
+        "20+ yil"
     ],
     "Severe knee osteoarthritis or rheumatoid arthritis": [
         "Тяжёлый остеоартрит или ревматоидный артрит колена",
@@ -173,6 +193,10 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Палата, сестринский уход и лекарства",
         "Palata, hamshiralik parvarishi va dorilar"
     ],
+    "Hospital room, nursing, & medicines": [
+        "Палата, сестринский уход и лекарства",
+        "Palata, hamshiralik parvarishi va dorilar"
+    ],
     "In-hospital physiotherapy": [
         "Физиотерапия в больнице",
         "Shifoxonadagi fizioterapiya"
@@ -305,6 +329,10 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Paket odatda quyidagilarni o‘z ichiga oladi"
     ],
     "Costs are indicative and may vary by hospital, surgeon, implant, and medical condition. Share your reports to receive a personalized cost estimate.": [
+        "Цены являются ориентировочными и могут различаться в зависимости от больницы, хирурга, импланта и состояния здоровья. Отправьте медицинские документы, чтобы получить персональный расчёт стоимости.",
+        "Narxlar taxminiy bo‘lib, shifoxona, jarroh, implant va sog‘liq holatiga qarab farq qilishi mumkin. Shaxsiylashtirilgan narx hisobini olish uchun tibbiy hujjatlaringizni yuboring."
+    ],
+    "Costs are indicative and may vary by hospital, surgeon, implant, and medical condition. Share your reports to receive a personalized cost estimate": [
         "Цены являются ориентировочными и могут различаться в зависимости от больницы, хирурга, импланта и состояния здоровья. Отправьте медицинские документы, чтобы получить персональный расчёт стоимости.",
         "Narxlar taxminiy bo‘lib, shifoxona, jarroh, implant va sog‘liq holatiga qarab farq qilishi mumkin. Shaxsiylashtirilgan narx hisobini olish uchun tibbiy hujjatlaringizni yuboring."
     ],
@@ -611,6 +639,18 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Трансплантация почки в Индии | IndiaMD",
         "Hindistonda buyrak transplantatsiyasi | IndiaMD"
     ],
+    "Kidney Transplant in India": [
+        "Трансплантация почки в Индии",
+        "Hindistonda buyrak transplantatsiyasi"
+    ],
+    "Get Free Opinion & Cost for Kidney Transplant": [
+        "Бесплатное заключение и расчёт стоимости трансплантации почки",
+        "Buyrak transplantatsiyasi bo‘yicha bepul xulosa va narx hisobi"
+    ],
+    "Routine pre-surgery tests": [
+        "Стандартные предоперационные обследования",
+        "Operatsiyadan oldingi odatiy tekshiruvlar"
+    ],
     "Robotic & Laparoscopic Surgery Options": [
         "Варианты роботизированной и лапароскопической хирургии",
         "Robotik va laparoskopik jarrohlik usullari"
@@ -802,6 +842,26 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
     "Robotic Prostate Surgery in India | IndiaMD": [
         "Роботизированная операция на простате в Индии | IndiaMD",
         "Hindistonda prostatada robotik operatsiya | IndiaMD"
+    ],
+    "Robotic Prostate Surgery in India": [
+        "Роботизированная операция на простате в Индии",
+        "Hindistonda prostatada robotik operatsiya"
+    ],
+    "Get Free Opinion & Cost for Robotic Prostate Surgery": [
+        "Бесплатное заключение и расчёт стоимости роботизированной операции на простате",
+        "Prostatada robotik operatsiya bo‘yicha bepul xulosa va narx hisobi"
+    ],
+    "Pre-Surgery Tests": [
+        "Предоперационные обследования",
+        "Operatsiyadan oldingi tekshiruvlar"
+    ],
+    "Robotic Surgery": [
+        "Роботизированная операция",
+        "Robotik jarrohlik"
+    ],
+    "Neurology": [
+        "Неврология",
+        "Nevrologiya"
     ],
     "Robotic Prostate Surgery": [
         "Роботизированная операция на простате",
