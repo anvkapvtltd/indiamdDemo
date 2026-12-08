@@ -256,6 +256,10 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Бесплатное заключение",
         "Bepul xulosa olish"
     ],
+    "Get a Free Opinion": [
+        "Получить бесплатное заключение",
+        "Bepul xulosa oling"
+    ],
     "Get Free Opinion & Cost for Robotic TKR": [
         "Бесплатное заключение и стоимость роботизированной замены колена",
         "Robotik tizza protezlash bo‘yicha bepul xulosa va narx"
