@@ -206,9 +206,9 @@
             "Nyu-Dehli, Mumbay, Chennay, Haydarobod, Bengaluru, Kolkata va Ahmadobod kabi shaharlardagi yetakchi shifoxonalar kardiologiya, onkologiya, ortopediya, nevrologiya, neyroxirurgiya, gastroenterologiya, organ transplantatsiyasi, urologiya, bepushtlikni davolash, kosmetik va rekonstruktiv jarrohlik va boshqa yo‘nalishlarda ixtisoslashgan yordam ko‘rsatadi."
         ],
         "Advanced & Robotic Technology": ["Передовые и роботизированные технологии", "Zamonaviy va robotlashtirilgan texnologiyalar"],
-        "Connect with specialists across a wide range of medical disciplines and complex treatments.": [
-            "Связь со специалистами широкого спектра медицинских направлений и сложных видов лечения.",
-            "Keng ko‘lamli tibbiy yo‘nalishlar va murakkab davolash turlari bo‘yicha mutaxassislar bilan bog‘laning."
+        "Connect with specialists across multiple medical disciplines and complex treatments.": [
+            "Обратитесь к специалистам разных медицинских направлений, в том числе по сложным видам лечения.",
+            "Turli tibbiy yo‘nalishlar va murakkab davolash usullari bo‘yicha mutaxassislarga murojaat qiling."
         ],
         "Experienced Medical Specialists": ["Опытные медицинские специалисты", "Tajribali tibbiy mutaxassislar"],
         "Cost-Effective Treatment": ["Доступная стоимость лечения", "Hamyonbop davolanish"],
@@ -217,19 +217,19 @@
             "Raqobatbardosh narxlarda va shaffof hisob-kitob bilan sifatli tibbiy yordam oling."
         ],
         "Multilingual Translator Support": ["Многоязычная поддержка переводчиков", "Ko‘p tilli tarjimon yordami"],
-        "Language assistance and interpreter services to help international patients communicate comfortably with doctors and care teams.": [
-            "Языковая поддержка и услуги переводчиков, чтобы иностранные пациенты могли комфортно общаться с врачами и медперсоналом.",
-            "Xorijiy bemorlar shifokorlar va tibbiy xodimlar bilan bemalol muloqot qilishlari uchun til yordami va tarjimon xizmatlari."
+        "Communicate comfortably with doctors and care teams through Uzbek and Russian language assistance.": [
+            "Общайтесь с врачами и медицинскими командами с помощью языковой поддержки на узбекском и русском языках.",
+            "O‘zbek va rus tillaridagi yordam orqali shifokorlar va tibbiy jamoalar bilan bemalol muloqot qiling."
         ],
         "Travel & Accommodation Support": ["Помощь с поездкой и проживанием", "Sayohat va turar joy bo‘yicha yordam"],
-        "Assistance with airport transfers, hotels, local transportation, SIM cards, and other travel needs": [
-            "Помощь с трансфером из аэропорта, отелями, местным транспортом, SIM-картами и другими вопросами поездки",
-            "Aeroport transferi, mehmonxonalar, mahalliy transport, SIM-kartalar va boshqa sayohat ehtiyojlarida yordam"
+        "Get assistance with airport transfers, hotels, local transport, SIM cards, and travel arrangements.": [
+            "Получите помощь с трансфером из аэропорта, отелями, местным транспортом, SIM-картами и организацией поездки.",
+            "Aeroport transferi, mehmonxonalar, mahalliy transport, SIM-kartalar va safarni tashkil qilishda yordam oling."
         ],
         "Dedicated Medical Concierge": ["Персональный медицинский консьерж", "Shaxsiy tibbiy konsyerj"],
-        "A dedicated IndiaMD coordinator to help manage appointments, medical records, hospital coordination, and communication.": [
-            "Персональный координатор IndiaMD поможет с записью на приёмы, медицинскими документами, взаимодействием с больницей и общением.",
-            "Shaxsiy IndiaMD koordinatori qabulga yozilish, tibbiy hujjatlar, shifoxona bilan muvofiqlashtirish va muloqotda yordam beradi."
+        "Your personal IndiaMD coordinator manages appointments, medical records, hospital coordination, and communication.": [
+            "Ваш персональный координатор IndiaMD организует приёмы, ведение медицинских документов, взаимодействие с больницей и общение.",
+            "Shaxsiy IndiaMD koordinatori qabulga yozilish, tibbiy hujjatlar, shifoxona bilan muvofiqlashtirish va muloqotni boshqaradi."
         ],
         "Forex & Payment Assistance": ["Помощь с обменом валюты и оплатой", "Valyuta ayirboshlash va to‘lov bo‘yicha yordam"],
         "Support with foreign currency exchange and payment-related requirements during your medical journey.": [

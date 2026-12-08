@@ -114,14 +114,23 @@
                 <!-- Brand Logo -->
                 <div class="flex items-center min-w-0">
                     <a class="flex items-center gap-2 group transition-transform hover:scale-[1.02]" data-path="home"
-                        href="/" title="IndiaMD Medical Destination">
-                        <img src="Logo.png" alt="IndiaMD Medical Destination"
+                        href="#home" title="IndiaMD Medical Destination">
+                        <img src="logo.png" alt="IndiaMD Medical Destination"
                             class="h-8 min-[400px]:h-9 sm:h-12 w-auto max-w-full object-contain py-0.5" />
                     </a>
                 </div>
 
                 <!-- Desktop Navigation Links (with scroll redirection) -->
                 <nav class="hidden xl:flex items-center gap-1" id="desktop-nav">
+
+                    <!-- <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
+                        data-path="doctors" href="#doctors">Doctors</a> -->
+                    <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
+                        data-path="hospitals" href="#hospitals">Hospitals</a>
+                    <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
+                        data-path="treatments-and-specialties" href="#treatments-and-specialties">Treatments &amp;
+                        Specialties</a>
+
                     <!-- Services dropdown -->
                     <div class="relative group" id="services-nav">
                         <button type="button" id="services-nav-btn" aria-haspopup="true"
@@ -178,13 +187,7 @@
                             </div>
                         </div>
                     </div>
-                    <!-- <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
-                        data-path="doctors" href="#doctors">Doctors</a> -->
-                    <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
-                        data-path="hospitals" href="#hospitals">Hospitals</a>
-                    <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
-                        data-path="treatments-and-specialties" href="#treatments-and-specialties">Treatments &amp;
-                        Specialties</a>
+
                     <!-- <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
                         data-path="cost-estimator" href="#cost-estimator">Cost Estimator</a> -->
                     <a class="nav-tab px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-lg transition-all"
@@ -265,6 +268,24 @@
             class="hidden xl:hidden w-full bg-surface/98 backdrop-blur-2xl border-b border-surface-variant shadow-2xl transition-all duration-300 max-h-[calc(100vh-6rem)] overflow-y-auto">
             <div class="max-w-[92%] mx-auto px-4 py-4 space-y-2">
 
+
+                <a class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl font-label-md text-primary hover:bg-surface-container-high transition-colors"
+                    href="#hospitals">
+                    <span class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">local_hospital</span>
+                        <span class="font-bold">Hospitals</span>
+                    </span>
+                    <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
+                </a>
+                <a class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl font-label-md text-primary hover:bg-surface-container-high transition-colors"
+                    href="#treatments-and-specialties">
+                    <span class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">medical_services</span>
+                        <span class="font-bold">Treatments &amp; Specialties</span>
+                    </span>
+                    <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
+                </a>
+
                 <!-- Services (collapsible) -->
                 <details class="group/svc">
                     <summary
@@ -300,22 +321,6 @@
                     </div>
                 </details>
 
-                <a class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl font-label-md text-primary hover:bg-surface-container-high transition-colors"
-                    href="#hospitals">
-                    <span class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-secondary">local_hospital</span>
-                        <span class="font-bold">Hospitals</span>
-                    </span>
-                    <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
-                </a>
-                <a class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl font-label-md text-primary hover:bg-surface-container-high transition-colors"
-                    href="#treatments-and-specialties">
-                    <span class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-secondary">medical_services</span>
-                        <span class="font-bold">Treatments &amp; Specialties</span>
-                    </span>
-                    <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
-                </a>
 
                 <a class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl font-label-md text-primary hover:bg-surface-container-high transition-colors"
                     href="#patient-stories">
@@ -353,6 +358,9 @@
             </div>
         </div>
     </header>
+
+
+    
     <main class="w-full pt-16 bg-surface">
         <div class="flex flex-col w-full">
             <!-- Top Ambient Glow & Hero Grid Section -->

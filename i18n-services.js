@@ -5,161 +5,165 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Роботизированная замена коленного сустава в Индии | IndiaMD",
         "Hindistonda tizzani robotik almashtirish | IndiaMD"
     ],
-    "Sub-millimetre precision": [
-        "Субмиллиметровая точность",
-        "Millimetrdan ham yuqori aniqlik"
+    "Precision-guided surgery": [
+        "Операция с высокой точностью",
+        "Yuqori aniqlikdagi operatsiya"
     ],
-    "Walking within 24–48 hours": [
+    "Walking in 24-48 hours": [
         "Ходьба через 24–48 часов",
         "24–48 soat ichida yurish"
     ],
-    "Patient Satisfaction": [
-        "Удовлетворённость пациентов",
-        "Bemorlar mamnunligi"
+    "JCI & NABH accredited Hospitals": [
+        "Больницы, аккредитованные JCI и NABH",
+        "JCI va NABH tomonidan akkreditatsiyadan o‘tgan shifoxonalar"
     ],
-    "Days in Hospital": [
-        "Дней в больнице",
-        "Kun shifoxonada"
+    "Hospital Stay": [
+        "Пребывание в больнице",
+        "Shifoxonada qolish"
     ],
-    "Days Stay in India": [
-        "Дней пребывания в Индии",
-        "Kun Hindistonda"
+    "Stay in India": [
+        "Пребывание в Индии",
+        "Hindistonda qolish"
     ],
-    "Years Implant Life": [
-        "Лет срок службы импланта",
-        "Yil implant xizmat muddati"
+    "Initial Mobilization": [
+        "Начало ходьбы",
+        "Dastlabki harakatlanish"
+    ],
+    "Expected Implant Life": [
+        "Ожидаемый срок службы импланта",
+        "Implantning kutilayotgan xizmat muddati"
     ],
     "Severe knee osteoarthritis or rheumatoid arthritis": [
         "Тяжёлый остеоартрит или ревматоидный артрит колена",
         "Tizzaning og‘ir osteoartriti yoki revmatoid artriti"
     ],
-    "Constant knee pain that limits walking or sleep": [
+    "Persistent knee pain affecting walking or sleep": [
         "Постоянная боль в колене, мешающая ходьбе или сну",
-        "Yurish yoki uyquga xalaqit beradigan doimiy tizza og‘rig‘i"
+        "Yurish yoki uyquga ta’sir qiladigan doimiy tizza og‘rig‘i"
     ],
-    "Knee deformity such as bow-legs or knock-knees": [
-        "Деформация колена (O- или X-образные ноги)",
-        "Tizza deformatsiyasi (O yoki X shaklidagi oyoqlar)"
+    "Knee deformities, such as bow legs or knock knees": [
+        "Деформации колена, например O- или X-образные ноги",
+        "Tizza deformatsiyalari, masalan, O yoki X shaklidagi oyoqlar"
     ],
-    "No relief from medicines, injections or physiotherapy": [
-        "Нет облегчения от лекарств, инъекций или физиотерапии",
-        "Dori, ukol yoki fizioterapiyadan naf bo‘lmaganda"
+    "Limited relief from medicines, injections, or physiotherapy": [
+        "Лекарства, инъекции или физиотерапия приносят лишь ограниченное облегчение",
+        "Dori-darmonlar, inʼeksiyalar yoki fizioterapiya faqat cheklangan darajada yordam berganda"
     ],
     "Precise Implant Alignment": [
         "Точная установка импланта",
         "Implantni aniq joylashtirish"
     ],
-    "3D planning and robotic guidance help position the implant exactly as planned.": [
-        "3D-планирование и роботизированная навигация помогают установить имплант точно по плану.",
-        "3D rejalashtirish va robotik yo‘naltirish implantni rejaga aniq mos o‘rnatishga yordam beradi."
+    "3D planning and robotic guidance support accurate implant positioning.": [
+        "3D-планирование и роботизированная навигация помогают точно установить имплант.",
+        "3D rejalashtirish va robotik yo‘naltirish implantni aniq joylashtirishga yordam beradi."
     ],
     "Less Pain & Blood Loss": [
         "Меньше боли и кровопотери",
         "Kamroq og‘riq va qon yo‘qotish"
     ],
-    "Bone-preserving technique with minimal damage to surrounding tissue.": [
-        "Щадящая техника с минимальной травмой окружающих тканей.",
-        "Atrofdagi to‘qimalarga minimal zarar yetkazadigan, suyakni asraydigan usul."
+    "Precision-guided techniques aim to minimize tissue damage and blood loss.": [
+        "Методы с точным наведением направлены на минимизацию повреждения тканей и кровопотери.",
+        "Aniq yo‘naltiriladigan usullar to‘qimalar shikastlanishi va qon yo‘qotilishini kamaytirishga qaratilgan."
     ],
     "Faster Recovery": [
         "Быстрое восстановление",
         "Tez tiklanish"
     ],
-    "Most patients walk with support within 24–48 hours of surgery.": [
-        "Большинство пациентов начинают ходить с опорой через 24–48 часов после операции.",
-        "Ko‘pchilik bemorlar operatsiyadan keyin 24–48 soat ichida tayanch bilan yura boshlaydi."
+    "Early mobilization may begin within 24–48 hours, depending on recovery.": [
+        "Ранняя мобилизация может начаться в течение 24–48 часов в зависимости от восстановления.",
+        "Tiklanish jarayoniga qarab, dastlabki harakatlanish 24–48 soat ichida boshlanishi mumkin."
     ],
-    "Natural Knee Movement": [
-        "Естественное движение колена",
-        "Tizzaning tabiiy harakati"
+    "Improved Knee Movement": [
+        "Улучшение подвижности колена",
+        "Tizza harakatining yaxshilanishi"
     ],
-    "Better balance of ligaments for a more natural-feeling knee.": [
-        "Лучший баланс связок — колено ощущается более естественно.",
-        "Boylamlarning yaxshi muvozanati tizzani tabiiyroq his qilishga yordam beradi."
+    "Accurate implant placement supports better joint balance and movement.": [
+        "Точное положение импланта способствует лучшему балансу и подвижности сустава.",
+        "Implantning aniq joylashuvi bo‘g‘im muvozanati va harakatini yaxshilashga yordam beradi."
     ],
     "Long-Lasting Implant": [
         "Долговечный имплант",
         "Uzoq xizmat qiluvchi implant"
     ],
-    "Accurate positioning helps reduce implant wear over time.": [
-        "Точная установка помогает уменьшить износ импланта со временем.",
-        "Aniq o‘rnatish vaqt o‘tishi bilan implant yeyilishini kamaytirishga yordam beradi."
+    "Proper implant positioning may help reduce wear over time.": [
+        "Правильное положение импланта может помочь уменьшить его износ со временем.",
+        "Implantni to‘g‘ri joylashtirish vaqt o‘tishi bilan uning yeyilishini kamaytirishga yordam berishi mumkin."
     ],
-    "Affordable World-Class Care": [
-        "Мировой уровень по доступной цене",
-        "Hamyonbop narxda jahon darajasidagi yordam"
+    "Affordable Treatment in India": [
+        "Доступное лечение в Индии",
+        "Hindistonda hamyonbop davolanish"
     ],
-    "International-standard surgery at a fraction of the cost in many countries.": [
-        "Операция международного уровня за небольшую часть стоимости во многих странах.",
-        "Ko‘plab davlatlardagi narxning kichik qismiga xalqaro darajadagi operatsiya."
+    "Explore advanced knee replacement options at competitive treatment costs.": [
+        "Узнайте о современных вариантах замены коленного сустава по конкурентоспособной цене.",
+        "Raqobatbardosh narxlarda tizzani almashtirishning ilg‘or usullari bilan tanishing."
     ],
-    "Share Reports": [
-        "Отправьте документы",
-        "Hujjatlarni yuboring"
+    "Share Your Reports": [
+        "Поделитесь медицинскими документами",
+        "Tibbiy hujjatlaringizni ulashing"
     ],
-    "Send your knee X-rays and medical history for a free surgeon review.": [
-        "Отправьте рентген колена и историю болезни для бесплатной оценки хирургом.",
-        "Bepul jarroh baholashi uchun tizza rentgeni va kasallik tarixini yuboring."
+    "Submit your knee X-rays, medical reports, and health history for specialist review.": [
+        "Отправьте рентгеновские снимки колена, медицинские заключения и историю здоровья для оценки специалистом.",
+        "Mutaxassis ko‘rib chiqishi uchun tizza rentgeni, tibbiy hisobotlar va sog‘lig‘ingiz tarixini yuboring."
     ],
-    "Get Treatment Plan": [
+    "Get Your Treatment Plan": [
         "Получите план лечения",
-        "Davolash rejasini oling"
+        "Davolanish rejangizni oling"
     ],
-    "Receive the surgeon’s opinion, hospital options and a cost estimate.": [
-        "Получите заключение хирурга, варианты больниц и расчёт стоимости.",
-        "Jarroh xulosasi, shifoxona variantlari va narx hisob-kitobini oling."
+    "Receive the surgeon's opinion, hospital options, and an estimated treatment cost.": [
+        "Получите мнение хирурга, варианты клиник и ориентировочную стоимость лечения.",
+        "Jarroh xulosasi, shifoxona variantlari va taxminiy davolanish narxini oling."
     ],
-    "Pre-Surgery Tests": [
+    "Pre-Surgery Assessment": [
         "Предоперационное обследование",
-        "Operatsiyadan oldingi tekshiruvlar"
+        "Operatsiyadan oldingi baholash"
     ],
-    "On arrival, tests and a CT-based 3D plan of your knee are done.": [
-        "По прибытии проводятся анализы и 3D-планирование колена на основе КТ.",
-        "Kelganingizdan so‘ng tahlillar va KT asosida tizzangizning 3D rejasi tuziladi."
+    "Complete required tests and 3D CT-based knee planning before surgery.": [
+        "Пройдите необходимые обследования и 3D-планирование колена на основе КТ до операции.",
+        "Operatsiyadan oldin zarur tekshiruvlardan o‘ting va tizzaning KT asosidagi 3D rejalashtiruvini yakunlang."
     ],
-    "Robotic Surgery": [
-        "Роботизированная операция",
-        "Robotik operatsiya"
+    "Robotic Knee Replacement": [
+        "Роботизированная замена коленного сустава",
+        "Tizzani robot yordamida almashtirish"
     ],
-    "Surgery takes about 1.5–2 hours per knee under anaesthesia.": [
-        "Операция длится около 1,5–2 часов на одно колено под анестезией.",
-        "Operatsiya behushlik ostida har bir tizza uchun taxminan 1,5–2 soat davom etadi."
+    "Undergo robotic-assisted surgery performed by an experienced orthopedic surgeon.": [
+        "Операцию с роботизированной поддержкой проводит опытный хирург-ортопед.",
+        "Robot yordamidagi operatsiyani tajribali ortoped-jarroh bajaradi."
     ],
-    "Rehab & Return Home": [
-        "Реабилитация и возвращение домой",
-        "Reabilitatsiya va uyga qaytish"
+    "Recovery & Return Home": [
+        "Восстановление и возвращение домой",
+        "Tiklanish va uyga qaytish"
     ],
-    "Physiotherapy in India, then follow-up support after you fly home.": [
-        "Физиотерапия в Индии, затем сопровождение после возвращения домой.",
-        "Hindistonda fizioterapiya, so‘ng uyga qaytganingizdan keyin kuzatuv yordami."
+    "Begin rehabilitation in India, with follow-up guidance after returning home.": [
+        "Начните реабилитацию в Индии и получайте рекомендации после возвращения домой.",
+        "Hindistonda reabilitatsiyani boshlang, uyga qaytganingizdan keyin ham kuzatuv tavsiyalarini oling."
     ],
-    "Estimated Cost (One Knee)": [
-        "Примерная стоимость (одно колено)",
-        "Taxminiy narx (bitta tizza)"
+    "Unilateral Robotic Total Knee Replacement (TKR)": [
+        "Роботизированное тотальное эндопротезирование одного коленного сустава (TKR)",
+        "Bitta tizza bo‘g‘imini robot yordamida to‘liq almashtirish (TKR)"
     ],
-    "Both Knees": [
-        "Оба колена",
-        "Ikkala tizza"
+    "Bilateral Total Knee Replacement (TKR)": [
+        "Тотальное эндопротезирование обоих коленных суставов (TKR)",
+        "Ikkala tizza bo‘g‘imini to‘liq almashtirish (TKR)"
     ],
     "Hospital Stay": [
         "Пребывание в больнице",
         "Shifoxonada bo‘lish"
     ],
-    "3–5 days": [
-        "3–5 дней",
-        "3–5 kun"
+    "3–6 Days": [
+        "3–6 дней",
+        "3–6 kun"
     ],
     "Total Stay in India": [
         "Общее пребывание в Индии",
         "Hindistonda jami qolish"
     ],
-    "2–3 weeks": [
+    "2–3 Weeks": [
         "2–3 недели",
         "2–3 hafta"
     ],
-    "Surgeon & anaesthesia fees": [
-        "Гонорар хирурга и анестезия",
-        "Jarroh va anesteziya to‘lovlari"
+    "Surgeon & anesthesia fees": [
+        "Оплата услуг хирурга и анестезиолога",
+        "Jarroh va anesteziolog xizmatlari uchun to‘lov"
     ],
     "Robotic-assisted surgery & implant": [
         "Роботизированная операция и имплант",
@@ -174,38 +178,45 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Shifoxonadagi fizioterapiya"
     ],
     "Is robotic knee replacement safe?": [
-        "Безопасна ли роботизированная замена колена?",
-        "Tizzani robotik almashtirish xavfsizmi?"
+        "Безопасна ли роботизированная замена коленного сустава?",
+        "Tizzani robot yordamida almashtirish xavfsizmi?"
     ],
-    "Yes. It is a well-established procedure performed by experienced orthopaedic surgeons. The robot assists the surgeon — it never operates on its own.": [
-        "Да. Это хорошо отработанная процедура, которую выполняют опытные хирурги-ортопеды. Робот лишь помогает хирургу и никогда не оперирует самостоятельно.",
-        "Ha. Bu tajribali ortoped-jarrohlar bajaradigan yaxshi o‘zlashtirilgan amaliyot. Robot faqat jarrohga yordam beradi — hech qachon mustaqil operatsiya qilmaydi."
+    "Robotic-assisted knee replacement is an established procedure performed by experienced orthopedic surgeons. The surgeon remains in control throughout the operation, with robotic technology providing guidance.": [
+        "Роботизированная замена коленного сустава — это отработанная процедура, которую выполняют опытные хирурги-ортопеды. Хирург контролирует весь ход операции, а роботизированная система помогает ему ориентироваться.",
+        "Robot yordamida tizza bo‘g‘imini almashtirish — tajribali ortoped-jarrohlar bajaradigan sinalgan muolaja. Operatsiya davomida jarroh to‘liq nazoratni saqlaydi, robotik texnologiya esa unga yo‘l-yo‘riq beradi."
     ],
     "How soon can I walk after surgery?": [
         "Когда я смогу ходить после операции?",
         "Operatsiyadan keyin qachon yura olaman?"
     ],
-    "Most patients start walking with a walker within 24–48 hours and walk independently within 3–6 weeks.": [
-        "Большинство пациентов начинают ходить с ходунками через 24–48 часов и самостоятельно — через 3–6 недель.",
-        "Ko‘pchilik bemorlar 24–48 soat ichida yurgich bilan, 3–6 hafta ichida esa mustaqil yura boshlaydi."
+    "Many patients begin walking with support within 24-48 hours. Independent walking may take 3-6 weeks, depending on recovery.": [
+        "Многие пациенты начинают ходить с поддержкой в течение 24–48 часов. Самостоятельная ходьба может занять 3–6 недель в зависимости от восстановления.",
+        "Ko‘p bemorlar 24–48 soat ichida tayanch bilan yura boshlaydi. Tiklanish jarayoniga qarab, mustaqil yurish 3–6 hafta vaqt olishi mumkin."
     ],
     "Can both knees be replaced together?": [
-        "Можно ли заменить оба колена одновременно?",
+        "Можно ли заменить оба коленных сустава одновременно?",
         "Ikkala tizzani bir vaqtda almashtirish mumkinmi?"
     ],
-    "Yes, if your overall health allows it. Your surgeon will advise after reviewing your reports.": [
-        "Да, если позволяет общее состояние здоровья. Хирург даст рекомендацию после изучения ваших документов.",
-        "Ha, agar umumiy sog‘lig‘ingiz imkon bersa. Jarroh hujjatlaringizni ko‘rib chiqqach, tavsiya beradi."
+    "Yes, in selected cases. Your surgeon will assess your overall health and medical reports to determine whether simultaneous knee replacement is suitable.": [
+        "Да, в отдельных случаях. Хирург оценит общее состояние вашего здоровья и медицинские документы, чтобы определить, подходит ли вам одновременная замена обоих коленных суставов.",
+        "Ha, ayrim holatlarda. Jarroh bir vaqtning o‘zida ikkala tizzani almashtirish sizga mos kelishini aniqlash uchun umumiy sog‘lig‘ingiz va tibbiy hujjatlaringizni baholaydi."
     ],
-    "When can I fly back home?": [
-        "Когда я смогу улететь домой?",
-        "Qachon uyga uchib keta olaman?"
+    "How long will I need to stay in India?": [
+        "Как долго мне нужно будет оставаться в Индии?",
+        "Hindistonda qancha vaqt qolishim kerak?"
     ],
-    "Usually 2–3 weeks after surgery, once your surgeon confirms you are fit to travel.": [
-        "Обычно через 2–3 недели после операции, когда хирург подтвердит, что вы можете лететь.",
-        "Odatda operatsiyadan 2–3 hafta o‘tgach, jarroh safarga tayyorligingizni tasdiqlagandan so‘ng."
+    "The typical stay may be around 2–3 weeks, including surgery, initial recovery, and follow-up. Your surgeon will advise based on your progress.": [
+        "Обычно пребывание длится около 2–3 недель и включает операцию, начальное восстановление и контрольный осмотр. Срок уточнит хирург с учётом вашего состояния.",
+        "Odatda qolish muddati taxminan 2–3 hafta bo‘lib, operatsiya, dastlabki tiklanish va nazorat ko‘rigini o‘z ichiga oladi. Jarroh ahvolingizga qarab muddatni tavsiya qiladi."
     ],
-    "Home": [
+    "When can I fly back to Uzbekistan?": [
+        "Когда я смогу вылететь обратно в Узбекистан?",
+        "O‘zbekistonga qachon qaytib uchishim mumkin?"
+    ],
+    "Many patients can travel 2–3 weeks after surgery, subject to recovery and clearance from their treating surgeon.": [
+        "Многие пациенты могут отправиться в дорогу через 2–3 недели после операции — в зависимости от восстановления и разрешения лечащего хирурга.",
+        "Ko‘p bemorlar operatsiyadan 2–3 hafta o‘tgach safarga chiqishi mumkin. Bu tiklanish jarayoni va davolovchi jarroh ruxsatiga bog‘liq."
+    ], "Home": [
         "Главная",
         "Bosh sahifa"
     ],
@@ -213,9 +224,9 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Роботизированная замена коленного сустава в Индии",
         "Hindistonda tizza bo‘g‘imini robotik almashtirish"
     ],
-    "Walk again with less pain. Get robotic-assisted total knee replacement by experienced orthopaedic surgeons at leading Indian hospitals — fully coordinated by IndiaMD.": [
-        "Снова ходите без боли. Роботизированное тотальное эндопротезирование колена у опытных хирургов-ортопедов в ведущих больницах Индии — под полной координацией IndiaMD.",
-        "Og‘riqsiz qayta yuring. Hindistonning yetakchi shifoxonalarida tajribali ortoped-jarrohlar tomonidan robot yordamida tizzani to‘liq protezlash — IndiaMD tomonidan to‘liq muvofiqlashtiriladi."
+    "Move beyond knee pain and get back to the life you love. Explore robotic knee replacement in India with experienced orthopedic surgeons, advanced technology, and end-to-end support from IndiaMD.": [
+        "Преодолейте боль в колене и вернитесь к жизни, которую любите. Узнайте о роботизированной замене коленного сустава в Индии: опытные хирурги-ортопеды, передовые технологии и полное сопровождение от IndiaMD.",
+        "Tizza og‘rig‘ini yengib, o‘zingiz sevgan hayotga qayting. Hindistonda robot yordamida tizza bo‘g‘imini almashtirish haqida bilib oling: tajribali ortoped-jarrohlar, ilg‘or texnologiyalar va IndiaMD tomonidan boshidan oxirigacha ko‘mak."
     ],
     "Get Free Opinion": [
         "Бесплатное заключение",
@@ -245,13 +256,13 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Что такое роботизированная замена колена?",
         "Tizzani robotik almashtirish nima?"
     ],
-    "Robotic total knee replacement (TKR) replaces the damaged surfaces of the knee joint with a precisely fitted artificial implant. A 3D plan of your knee is created before surgery, and a robotic arm guides the surgeon to remove only the damaged bone and position the implant with high accuracy.": [
-        "Роботизированное тотальное эндопротезирование колена заменяет повреждённые поверхности коленного сустава точно подобранным искусственным имплантом. Перед операцией создаётся 3D-план вашего колена, а роботизированная рука помогает хирургу удалить только повреждённую кость и установить имплант с высокой точностью.",
-        "Robotik tizzani to‘liq protezlash tizza bo‘g‘imining shikastlangan yuzalarini aniq moslangan sun’iy implant bilan almashtiradi. Operatsiyadan oldin tizzangizning 3D rejasi tuziladi, robotik qo‘l esa jarrohga faqat shikastlangan suyakni olib tashlash va implantni yuqori aniqlikda o‘rnatishda yordam beradi."
+    "Robotic Total Knee Replacement (TKR) is an advanced procedure that replaces damaged surfaces of the knee joint with an artificial implant. Using 3D surgical planning and robotic assistance, the surgeon can precisely prepare the bone and position the implant for improved accuracy.": [
+        "Роботизированное тотальное эндопротезирование коленного сустава (TKR) — это современная операция, при которой повреждённые поверхности сустава заменяют искусственным имплантом. Благодаря 3D-планированию операции и роботизированной помощи хирург может точно подготовить кость и установить имплант.",
+        "Robot yordamida tizzani to‘liq protezlash (TKR) — tizza bo‘g‘imining shikastlangan yuzalarini sun’iy implant bilan almashtiradigan ilg‘or muolaja. 3D jarrohlik rejalashtiruvi va robot yordami orqali jarroh suyakni aniq tayyorlab, implantni yuqori aniqlikda joylashtiradi."
     ],
-    "The surgeon remains in full control throughout the operation. Greater precision usually means less soft-tissue damage, less pain and a faster return to daily activities.": [
-        "Хирург полностью контролирует ход операции. Более высокая точность обычно означает меньшую травму мягких тканей, меньше боли и более быстрое возвращение к повседневной жизни.",
-        "Operatsiya davomida jarroh jarayonni to‘liq nazorat qiladi. Yuqori aniqlik odatda yumshoq to‘qimalarning kamroq shikastlanishi, kamroq og‘riq va kundalik faoliyatga tezroq qaytishni anglatadi."
+    "The surgeon remains in full control throughout the procedure. Robotic assistance helps support precise implant placement while aiming to minimize soft-tissue damage, reduce pain, and support a smoother recovery.": [
+        "На протяжении всей процедуры хирург сохраняет полный контроль. Роботизированная помощь способствует точной установке импланта, помогая снизить риск повреждения мягких тканей и уменьшить боль для более комфортного восстановления.",
+        "Muolaja davomida jarroh to‘liq nazoratni saqlaydi. Robot yordami implantni aniq joylashtirishga ko‘maklashadi, yumshoq to‘qimalar shikastlanishini kamaytirish, og‘riqni yengillashtirish va tiklanish jarayonini qulayroq o‘tkazishga yordam beradi."
     ],
     "Who Is It For?": [
         "Кому подходит?",
@@ -281,17 +292,25 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Стоимость и пребывание",
         "Narx va qolish muddati"
     ],
-    "Robotic Knee Replacement Cost in India": [
-        "Стоимость роботизированной замены колена в Индии",
-        "Hindistonda tizzani robotik almashtirish narxi"
+    "Robotic TKR Cost in India": [
+        "Стоимость роботизированного эндопротезирования коленного сустава в Индии",
+        "Hindistonda tizza bo‘g‘imini robot yordamida to‘liq almashtirish narxi"
+    ],
+    "Unilateral Robotic Total Knee": [
+        "Роботизированное тотальное эндопротезирование одного коленного сустава",
+        "Bitta tizza bo‘g‘imini robot yordamida to‘liq almashtirish"
     ],
     "Package Usually Includes": [
         "Пакет обычно включает",
         "Paket odatda quyidagilarni o‘z ichiga oladi"
     ],
-    "Costs are indicative and vary by hospital, surgeon and medical condition. Share your reports to get an exact estimate.": [
-        "Цены ориентировочные и зависят от больницы, хирурга и состояния здоровья. Отправьте документы, чтобы получить точный расчёт.",
-        "Narxlar taxminiy bo‘lib, shifoxona, jarroh va sog‘liq holatiga qarab farq qiladi. Aniq hisob-kitob olish uchun hujjatlaringizni yuboring."
+    "Costs are indicative and may vary by hospital, surgeon, implant, and medical condition. Share your reports to receive a personalized cost estimate.": [
+        "Цены являются ориентировочными и могут различаться в зависимости от больницы, хирурга, импланта и состояния здоровья. Отправьте медицинские документы, чтобы получить персональный расчёт стоимости.",
+        "Narxlar taxminiy bo‘lib, shifoxona, jarroh, implant va sog‘liq holatiga qarab farq qilishi mumkin. Shaxsiylashtirilgan narx hisobini olish uchun tibbiy hujjatlaringizni yuboring."
+    ],
+    "Costs are indicative and may vary by hospital, surgeon, and medical condition. Share your medical reports to receive a personalized cost estimate.": [
+        "Цены являются ориентировочными и могут различаться в зависимости от больницы, хирурга и состояния здоровья. Отправьте медицинские документы, чтобы получить персональный расчёт стоимости.",
+        "Narxlar taxminiy bo‘lib, shifoxona, jarroh va sog‘liq holatiga qarab farq qilishi mumkin. Shaxsiylashtirilgan narx hisobini olish uchun tibbiy hujjatlaringizni yuboring."
     ],
     "Get Exact Cost Estimate": [
         "Узнать точную стоимость",
@@ -313,137 +332,165 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Часто задаваемые вопросы",
         "Ko‘p so‘raladigan savollar"
     ],
-    "Ready to Walk Pain-Free Again?": [
-        "Готовы снова ходить без боли?",
-        "Yana og‘riqsiz yurishga tayyormisiz?"
+    "Ready to Take Your Next Pain-Free Step?": [
+        "Готовы сделать следующий шаг к жизни без боли?",
+        "Og‘riqsiz hayot sari navbatdagi qadamingizni tashlashga tayyormisiz?"
     ],
-    "Share your knee X-rays and get a free surgeon opinion with a transparent cost estimate within 24–48 hours.": [
-        "Отправьте рентген колена и получите бесплатное заключение хирурга с прозрачным расчётом стоимости в течение 24–48 часов.",
-        "Tizza rentgenini yuboring va 24–48 soat ichida shaffof narx hisob-kitobi bilan bepul jarroh xulosasini oling."
+    "Share your knee X-rays and medical reports to receive a specialist opinion and a personalized treatment cost estimate for robotic knee replacement in India.": [
+        "Отправьте рентген колена и медицинские отчеты, чтобы получить заключение специалиста и персональную оценку стоимости роботизированного эндопротезирования коленного сустава в Индии.",
+        "Tizza rentgeni va tibbiy hisobotlaringizni yuboring, Hindistonda robot yordamida tizza bo‘g‘imini almashtirish uchun mutaxassis xulosasi va shaxsiylashtirilgan narx baholashini oling."
     ],
     "Liver Transplant in India | IndiaMD": [
         "Трансплантация печени в Индии | IndiaMD",
         "Hindistonda jigar transplantatsiyasi | IndiaMD"
     ],
-    "Living donor transplant expertise": [
-        "Опыт пересадки от живого донора",
-        "Tirik donordan transplantatsiya tajribasi"
+    "Living & Deceased Donor Transplants": [
+        "Трансплантация от живого и посмертного донора",
+        "Tirik va vafot etgan donor transplantatsiyasi"
     ],
-    "Dedicated transplant ICU": [
-        "Специализированная реанимация для трансплантации",
-        "Maxsus transplantatsiya reanimatsiyasi"
+    "Dedicated Transplant Care": [
+        "Специализированная помощь при трансплантации",
+        "Transplantatsiya bo‘yicha maxsus yordam"
     ],
-    "Success Rate": [
-        "Успешных операций",
-        "Muvaffaqiyat darajasi"
+    "18 / 8 Days": [
+        "18 / 8 дней",
+        "18 / 8 kun"
     ],
-    "Weeks in Hospital": [
-        "Недели в больнице",
-        "Hafta shifoxonada"
+    "Hospital Stay (Patient / Donor)": [
+        "Пребывание в больнице (пациент / донор)",
+        "Shifoxonada qolish (bemor / donor)"
     ],
-    "Months Stay in India": [
-        "Месяца пребывания в Индии",
-        "Oy Hindistonda"
+    "2–3 Months": [
+        "2–3 месяца",
+        "2–3 oy"
     ],
     "Transplant Team Support": [
         "Поддержка команды трансплантологов",
         "Transplantatsiya jamoasi yordami"
     ],
-    "End-stage liver disease or liver cirrhosis": [
-        "Терминальная стадия заболевания печени или цирроз",
-        "Jigar kasalligining so‘nggi bosqichi yoki jigar sirrozi"
+    "Living & Deceased": [
+        "Живой и посмертный доноры",
+        "Tirik va vafot etgan donorlar"
     ],
-    "Liver failure due to hepatitis B or C": [
-        "Печёночная недостаточность из-за гепатита B или C",
-        "B yoki C gepatiti tufayli jigar yetishmovchiligi"
+    "Donor Transplant Options": [
+        "Варианты трансплантации от донора",
+        "Donor transplantatsiyasi variantlari"
     ],
-    "Early-stage liver cancer (HCC)": [
-        "Рак печени на ранней стадии (ГЦК)",
-        "Jigar saratonining erta bosqichi (GSK)"
+    "End-stage liver disease or advanced liver cirrhosis": [
+        "Терминальная стадия заболевания печени или запущенный цирроз печени",
+        "Jigar kasalligining so‘nggi bosqichi yoki rivojlangan jigar sirrozi"
     ],
-    "Acute liver failure or genetic liver disorders in children": [
-        "Острая печёночная недостаточность или наследственные болезни печени у детей",
-        "Bolalarda o‘tkir jigar yetishmovchiligi yoki irsiy jigar kasalliklari"
+    "Liver failure caused by hepatitis B or C": [
+        "Печёночная недостаточность, вызванная гепатитом B или C",
+        "B yoki C gepatiti sababli yuzaga kelgan jigar yetishmovchiligi"
     ],
-    "Experienced Transplant Teams": [
-        "Опытные команды трансплантологов",
-        "Tajribali transplantatsiya jamoalari"
+    "Selected cases of early-stage liver cancer (HCC)": [
+        "Отдельные случаи рака печени на ранней стадии (ГЦК)",
+        "Jigar saratonining erta bosqichidagi ayrim holatlar (GSK)"
     ],
-    "Indian centres perform thousands of liver transplants every year, including complex cases.": [
-        "Индийские центры ежегодно проводят тысячи пересадок печени, включая сложные случаи.",
-        "Hindiston markazlari har yili minglab jigar transplantatsiyalarini, jumladan murakkab holatlarni bajaradi."
+    "Acute liver failure": [
+        "Острая печёночная недостаточность",
+        "O‘tkir jigar yetishmovchiligi"
     ],
-    "Living Donor Programme": [
-        "Программа живого донорства",
-        "Tirik donorlik dasturi"
+    "Genetic or metabolic liver disorders, including in children": [
+        "Генетические или метаболические заболевания печени, в том числе у детей",
+        "Genetik yoki metabolik jigar kasalliklari, jumladan bolalarda"
     ],
-    "No long waiting lists — a suitable family member can be your donor.": [
-        "Без долгих листов ожидания — донором может стать подходящий родственник.",
-        "Uzoq navbatlarsiz — mos keladigan qarindosh donoringiz bo‘lishi mumkin."
+    "Access experienced liver transplant surgeons and multidisciplinary specialists at leading Indian hospitals.": [
+        "Обратитесь к опытным хирургам-трансплантологам и специалистам разных направлений в ведущих больницах Индии.",
+        "Hindistonning yetakchi shifoxonalarida tajribali jigar transplantatsiyasi jarrohlari va turli yo‘nalish mutaxassislariga murojaat qiling."
     ],
-    "Advanced Transplant ICU": [
-        "Современная реанимация",
-        "Zamonaviy transplantatsiya reanimatsiyasi"
+    "Living Donor Transplant Options": [
+        "Варианты трансплантации от живого донора",
+        "Tirik donordan transplantatsiya variantlari"
     ],
-    "Dedicated intensive care with infection control for the donor and recipient.": [
-        "Специализированная интенсивная терапия с инфекционным контролем для донора и реципиента.",
-        "Donor va bemor uchun infeksiya nazorati bilan maxsus intensiv terapiya."
+    "Explore living donor transplantation, subject to donor suitability and applicable medical and legal approvals.": [
+        "Рассмотрите трансплантацию от живого донора с учётом его пригодности, медицинских показаний и необходимых юридических разрешений.",
+        "Donorning mosligi, tibbiy ko‘rsatmalar va zarur huquqiy ruxsatlarni hisobga olgan holda tirik donordan transplantatsiya imkoniyatlarini ko‘rib chiqing."
     ],
-    "Legal & Documentation Support": [
-        "Юридическая помощь и документы",
-        "Yuridik va hujjat bo‘yicha yordam"
+    "Advanced Transplant ICUs": [
+        "Современные отделения интенсивной терапии для трансплантации",
+        "Zamonaviy transplantatsiya intensiv terapiya bo‘limlari"
     ],
-    "Guidance on donor paperwork, embassy letters and committee approvals.": [
-        "Помощь с документами донора, письмами для посольства и одобрением комиссии.",
-        "Donor hujjatlari, elchixona xatlari va komissiya ruxsatlari bo‘yicha yo‘l-yo‘riq."
+    "Specialized intensive care facilities for close monitoring and support of donors and recipients.": [
+        "Специализированные отделения интенсивной терапии обеспечивают тщательное наблюдение и поддержку доноров и реципиентов.",
+        "Maxsus intensiv terapiya bo‘limlari donorlar va retsipiyentlarni yaqindan kuzatish hamda qo‘llab-quvvatlash uchun xizmat qiladi."
     ],
-    "Lifelong Follow-Up Guidance": [
-        "Пожизненное сопровождение",
-        "Umrbod kuzatuv bo‘yicha maslahat"
+    "Donor & Legal Assistance": [
+        "Помощь донору и юридическое сопровождение",
+        "Donorga yordam va huquqiy ko‘mak"
     ],
-    "Clear plan for immunosuppressant medicines and remote check-ups after you return.": [
-        "Чёткий план приёма иммуносупрессантов и дистанционные осмотры после возвращения.",
-        "Immunosupressant dorilar bo‘yicha aniq reja va qaytganingizdan keyin masofaviy ko‘riklar."
+    "Guidance with donor evaluation, medical documentation, and required authorization procedures.": [
+        "Помощь в организации обследования донора, подготовке медицинских документов и прохождении необходимых процедур получения разрешения.",
+        "Donorni tekshirishni muvofiqlashtirish, tibbiy hujjatlarni tayyorlash va zarur ruxsat olish jarayonlarida yordam."
     ],
-    "Send your liver function tests, scans and medical history for review by a transplant surgeon.": [
-        "Отправьте анализы функции печени, снимки и историю болезни для оценки хирургом-трансплантологом.",
-        "Transplantatsiya jarrohi baholashi uchun jigar tahlillari, tasvirlar va kasallik tarixini yuboring."
+    "Post-Transplant Follow-Up": [
+        "Наблюдение после трансплантации",
+        "Transplantatsiyadan keyingi kuzatuv"
+    ],
+    "Support with recovery planning, medication guidance, and follow-up coordination after returning home.": [
+        "Помощь с планированием восстановления, рекомендациями по лекарствам и последующим наблюдением после возвращения домой.",
+        "Uyga qaytgandan keyin tiklanishni rejalashtirish, dorilar bo‘yicha tavsiyalar va keyingi kuzatuvni muvofiqlashtirishda yordam."
+    ],
+    "Cost-Effective Treatment Options": [
+        "Доступные варианты лечения",
+        "Hamyonbop davolanish variantlari"
+    ],
+    "Explore internationally recognized transplant care at competitive treatment costs in India.": [
+        "Узнайте о признанной на международном уровне трансплантационной помощи в Индии по конкурентоспособной стоимости.",
+        "Hindistonda raqobatbardosh narxlarda xalqaro miqyosda tan olingan transplantatsiya xizmatlari bilan tanishing."
+    ],
+    "Submit liver function tests, scans, medical reports, and health history for specialist review.": [
+        "Отправьте анализы функции печени, снимки, медицинские заключения и историю здоровья для оценки специалистом.",
+        "Mutaxassis ko‘rib chiqishi uchun jigar faoliyati tahlillari, tasvirlar, tibbiy hisobotlar va sog‘lig‘ingiz tarixini yuboring."
     ],
     "Donor Evaluation": [
         "Обследование донора",
         "Donorni tekshirish"
     ],
-    "Blood group matching and health checks to confirm a suitable family donor.": [
-        "Проверка совместимости по группе крови и обследование здоровья для подбора подходящего донора из семьи.",
-        "Mos keladigan oilaviy donorni aniqlash uchun qon guruhi mosligi va sog‘liq tekshiruvlari."
+    "Complete donor blood group matching, medical assessments, and compatibility tests to evaluate donor suitability.": [
+        "Пройдите подбор донора по группе крови, медицинское обследование и тесты на совместимость, чтобы оценить его пригодность.",
+        "Donorning mosligini baholash uchun qon guruhini solishtirish, tibbiy ko‘riklar va moslik testlaridan o‘ting."
     ],
     "Legal Approvals": [
         "Юридические разрешения",
         "Yuridik ruxsatlar"
     ],
-    "We help prepare documents for the hospital’s transplant authorisation committee.": [
-        "Мы помогаем подготовить документы для комиссии больницы по разрешению трансплантации.",
-        "Shifoxonaning transplantatsiya ruxsat komissiyasi uchun hujjatlarni tayyorlashda yordam beramiz."
+    "Receive assistance with documentation and the required authorization process under Indian transplant regulations.": [
+        "Получите помощь с документами и необходимой процедурой получения разрешения согласно правилам Индии о трансплантации.",
+        "Hindistonning transplantatsiya qoidalariga muvofiq hujjatlar va zarur ruxsat olish jarayonida yordam oling."
     ],
     "Transplant Surgery": [
         "Операция по трансплантации",
         "Transplantatsiya operatsiyasi"
     ],
-    "Donor and recipient surgeries are performed together by the transplant team.": [
-        "Операции донору и реципиенту проводятся одновременно командой трансплантологов.",
-        "Donor va bemor operatsiyalari transplantatsiya jamoasi tomonidan bir vaqtda bajariladi."
+    "The donor and recipient procedures are coordinated and performed by the transplant team.": [
+        "Команда трансплантологов координирует и проводит операции донору и реципиенту.",
+        "Transplantatsiya jamoasi donor va retsipiyent muolajalarini muvofiqlashtiradi va bajaradi."
     ],
     "Recovery & Follow-Up": [
         "Восстановление и наблюдение",
         "Tiklanish va kuzatuv"
     ],
-    "Close monitoring in India, then long-term follow-up support from home.": [
-        "Тщательное наблюдение в Индии, затем долгосрочное сопровождение из дома.",
-        "Hindistonda sinchkov kuzatuv, so‘ng uyda uzoq muddatli kuzatuv yordami."
+    "Receive post-transplant monitoring in India, followed by ongoing follow-up coordination after returning home.": [
+        "Пройдите наблюдение после трансплантации в Индии, а после возвращения домой получайте помощь в координации дальнейшего наблюдения.",
+        "Hindistonda transplantatsiyadan keyingi kuzatuvdan o‘ting, uyga qaytgach esa keyingi kuzatuvni muvofiqlashtirish bo‘yicha yordam oling."
     ],
     "Living Donor Transplant": [
         "Трансплантация от живого донора",
         "Tirik donordan transplantatsiya"
+    ],
+    "Estimated Package Cost": [
+        "Ориентировочная стоимость пакета",
+        "Paketning taxminiy narxi"
+    ],
+    "Recipient Hospital Stay": [
+        "Пребывание реципиента в больнице",
+        "Retsipiyentning shifoxonada qolishi"
+    ],
+    "2-3 Weeks": [
+        "2–3 недели",
+        "2–3 hafta"
     ],
     "2–3 weeks (recipient)": [
         "2–3 недели (реципиент)",
@@ -457,61 +504,72 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "7–10 дней",
         "7–10 kun"
     ],
+    "7-10 Days": [
+        "7–10 дней",
+        "7–10 kun"
+    ],
+    "2-3 Months": [
+        "2–3 месяца",
+        "2–3 oy"
+    ],
     "2–3 months": [
         "2–3 месяца",
         "2–3 oy"
     ],
-    "Donor and recipient surgery": [
+    "Donor and recipient surgeries": [
         "Операции донору и реципиенту",
-        "Donor va bemor operatsiyalari"
+        "Donor va retsipiyent operatsiyalari"
     ],
-    "Transplant ICU, room & nursing": [
-        "Реанимация, палата и уход",
-        "Reanimatsiya, palata va parvarish"
+    "Transplant ICU, room, & nursing": [
+        "Отделение интенсивной терапии, палата и уход",
+        "Transplantatsiya intensiv terapiya bo‘limi, palata va parvarish"
     ],
-    "Medicines during hospital stay": [
+    "Medicines during hospitalization": [
         "Лекарства во время пребывания в больнице",
         "Shifoxonada bo‘lish davridagi dorilar"
     ],
-    "Who can be a liver donor?": [
-        "Кто может стать донором печени?",
-        "Kim jigar donori bo‘lishi mumkin?"
+    "Who can donate a part of their liver?": [
+        "Кто может пожертвовать часть своей печени?",
+        "Kim jigarining bir qismini donorlikka bera oladi?"
     ],
-    "Usually a healthy close family member aged 18–55 with a compatible blood group. Indian law requires the donor relationship to be documented.": [
-        "Обычно здоровый близкий родственник в возрасте 18–55 лет с совместимой группой крови. По закону Индии родство донора должно быть подтверждено документами.",
-        "Odatda 18–55 yoshdagi, qon guruhi mos keladigan sog‘lom yaqin qarindosh. Hindiston qonuniga ko‘ra donor bilan qarindoshlik hujjat bilan tasdiqlanishi kerak."
+    "A healthy individual may be considered for living liver donation after medical evaluation and approval under applicable Indian transplant regulations. Donor eligibility depends on health, compatibility, and legal requirements.": [
+        "Здорового человека могут рассмотреть в качестве живого донора печени после медицинского обследования и одобрения в соответствии с действующими правилами Индии о трансплантации. Возможность донорства зависит от состояния здоровья, совместимости и соблюдения требований закона.",
+        "Sog‘lom inson tibbiy ko‘rik va Hindistonda amal qiladigan transplantatsiya qoidalari bo‘yicha ruxsatdan so‘ng tirik jigar donori sifatida ko‘rib chiqilishi mumkin. Donorlikka moslik sog‘liq, muvofiqlik va qonuniy talablarga bog‘liq."
     ],
-    "Is it safe for the donor?": [
-        "Безопасно ли это для донора?",
-        "Bu donor uchun xavfsizmi?"
+    "Can a family member donate a part of their liver?": [
+        "Может ли член семьи пожертвовать часть своей печени?",
+        "Oila a’zosi jigarining bir qismini donorlikka bera oladimi?"
     ],
-    "Donors undergo detailed evaluation before surgery. Most return to normal activities within 6–8 weeks, and the liver regrows naturally.": [
-        "Перед операцией донор проходит детальное обследование. Большинство доноров возвращаются к обычной жизни через 6–8 недель, а печень восстанавливается естественным образом.",
-        "Operatsiyadan oldin donor batafsil tekshiruvdan o‘tadi. Ko‘pchilik donorlar 6–8 hafta ichida odatiy hayotga qaytadi, jigar esa tabiiy ravishda tiklanadi."
+    "Yes. An eligible family member may be considered for living donor transplantation, subject to medical suitability and required legal authorization.": [
+        "Да. Подходящего по состоянию здоровья члена семьи могут рассмотреть в качестве живого донора при условии медицинской пригодности и получения необходимых разрешений.",
+        "Ha. Tibbiy jihatdan mos va talabga javob beradigan oila a’zosi zarur qonuniy ruxsatlar olingan taqdirda tirik donor sifatida ko‘rib chiqilishi mumkin."
     ],
-    "How long do I need to stay in India?": [
-        "Сколько времени нужно пробыть в Индии?",
-        "Hindistonda qancha qolishim kerak?"
+    "How long does a liver transplant take?": [
+        "Сколько времени занимает трансплантация печени?",
+        "Jigar transplantatsiyasi qancha vaqt davom etadi?"
     ],
-    "Usually 2–3 months in total, including evaluation, surgery and early recovery.": [
-        "Обычно 2–3 месяца, включая обследование, операцию и раннее восстановление.",
-        "Odatda jami 2–3 oy, jumladan tekshiruv, operatsiya va dastlabki tiklanish."
+    "The surgery duration varies depending on the recipient's condition, donor type, and surgical complexity. Your transplant team will explain the expected procedure timeline.": [
+        "Продолжительность операции зависит от состояния реципиента, типа донора и сложности вмешательства. Команда трансплантологов объяснит ожидаемый ход и сроки процедуры.",
+        "Operatsiya davomiyligi retsipiyentning ahvoli, donor turi va jarrohlik amaliyotining murakkabligiga qarab farq qiladi. Transplantatsiya jamoasi muolajaning kutilayotgan muddati va bosqichlarini tushuntiradi."
     ],
-    "Will I need medicines after the transplant?": [
-        "Понадобятся ли лекарства после трансплантации?",
-        "Transplantatsiyadan keyin dori ichishim kerakmi?"
+    "The overall stay may be around 2-3 months, depending on recovery, medical monitoring, and follow-up requirements.": [
+        "Общее пребывание может составить около 2–3 месяцев в зависимости от восстановления, медицинского наблюдения и необходимости последующих осмотров.",
+        "Tiklanish, tibbiy kuzatuv va keyingi ko‘riklar zaruratiga qarab, umumiy qolish muddati taxminan 2–3 oy bo‘lishi mumkin."
     ],
-    "Yes, you will take immunosuppressant medicines to protect the new liver. Your transplant team will guide the doses and tests.": [
-        "Да, вы будете принимать иммуносупрессанты для защиты новой печени. Команда трансплантологов подберёт дозировки и анализы.",
-        "Ha, yangi jigarni himoya qilish uchun immunosupressant dorilarni qabul qilasiz. Transplantatsiya jamoasi dozalar va tahlillar bo‘yicha yo‘l-yo‘riq beradi."
+    "Will I need medication after a liver transplant?": [
+        "Понадобятся ли лекарства после трансплантации печени?",
+        "Jigar transplantatsiyasidan keyin dori ichishim kerak bo‘ladimi?"
     ],
-    "Liver Transplant in India": [
+    "Yes. Recipients generally require lifelong immunosuppressant medication to help prevent organ rejection, along with regular medical monitoring and follow-up.": [
+        "Да. Реципиентам обычно необходимо пожизненно принимать иммуносупрессивные препараты для профилактики отторжения органа, а также регулярно проходить медицинское наблюдение и контрольные осмотры.",
+        "Ha. Retsipiyentlar odatda a’zo rad etilishining oldini olish uchun umrbod immunosupressiv dori qabul qilishi, muntazam tibbiy kuzatuv va nazorat ko‘riklaridan o‘tishi kerak."
+    ],    "Liver Transplant in India": [
         "Трансплантация печени в Индии",
         "Hindistonda jigar transplantatsiyasi"
     ],
-    "A second chance at life. Access experienced liver transplant teams at India’s leading transplant centres, with complete donor and legal support from IndiaMD.": [
-        "Второй шанс на жизнь. Опытные команды трансплантологов в ведущих трансплантационных центрах Индии и полная поддержка IndiaMD в вопросах донора и документов.",
-        "Hayotga ikkinchi imkoniyat. Hindistonning yetakchi transplantatsiya markazlarida tajribali jigar transplantatsiyasi jamoalari va donor hamda hujjatlar bo‘yicha IndiaMD’ning to‘liq ko‘magi."
+    "A new beginning starts with the right care. Explore liver transplant options in India with experienced transplant specialists, advanced hospital facilities, and dedicated donor and patient coordination throughout your treatment journey.": [
+        "Новое начало начинается с правильного лечения. Узнайте о возможностях трансплантации печени в Индии: опытные специалисты, современное оснащение больниц и персональная координация для донора и пациента на протяжении всего лечения.",
+        "Yangi boshlanish to‘g‘ri davolanishdan boshlanadi. Hindistonda jigar transplantatsiyasi imkoniyatlari bilan tanishing: tajribali mutaxassislar, zamonaviy shifoxonalar hamda davolanish davomida donor va bemor uchun shaxsiy muvofiqlashtirish xizmati."
     ],
     "Get Free Opinion & Cost for Liver Transplant": [
         "Бесплатное заключение и стоимость трансплантации печени",
@@ -521,13 +579,13 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Что такое трансплантация печени?",
         "Jigar transplantatsiyasi nima?"
     ],
-    "A liver transplant replaces a diseased liver with a healthy one. In India, most transplants are living donor transplants, where a healthy family member donates part of their liver. Both the donor’s liver and the transplanted part regrow to near-normal size within a few months.": [
-        "При трансплантации печени больная печень заменяется здоровой. В Индии большинство операций — это пересадка от живого донора, когда здоровый родственник отдаёт часть своей печени. И у донора, и у реципиента печень восстанавливается почти до нормального размера за несколько месяцев.",
-        "Jigar transplantatsiyasida kasal jigar sog‘lomi bilan almashtiriladi. Hindistonda ko‘pchilik operatsiyalar tirik donordan amalga oshiriladi — sog‘lom qarindosh jigarining bir qismini beradi. Donor va bemorning jigari bir necha oy ichida deyarli normal hajmga qadar tiklanadi."
+    "A liver transplant is a surgical procedure in which a diseased or failing liver is replaced with a healthy liver from a donor. In India, living donor liver transplantation is commonly performed, allowing a healthy, eligible donor (often a family member) to donate a portion of their liver. Both the donor's remaining liver and the transplanted portion can regenerate over time.": [
+        "Трансплантация печени — это операция, при которой больную или отказавшую печень заменяют здоровой печенью донора. В Индии часто проводят трансплантацию от живого донора: здоровый донор, обычно член семьи, может пожертвовать часть печени. Оставшаяся часть печени донора и пересаженная часть печени реципиента способны со временем восстановиться.",
+        "Jigar transplantatsiyasi — kasallangan yoki faoliyati izdan chiqqan jigar donorning sog‘lom jigari bilan almashtiriladigan jarrohlik amaliyoti. Hindistonda tirik donordan jigar transplantatsiyasi keng qo‘llanadi: sog‘lom va talabga javob beradigan donor, ko‘pincha oila a’zosi, jigarining bir qismini berishi mumkin. Donorning qolgan jigari va ko‘chirib o‘tkazilgan qism vaqt o‘tishi bilan qayta tiklanishi mumkin."
     ],
-    "Every transplant follows Indian government regulations. IndiaMD helps you with donor evaluation, legal documentation and authorisation committee approvals.": [
-        "Каждая трансплантация проводится в соответствии с законодательством Индии. IndiaMD помогает с обследованием донора, юридическими документами и одобрением комиссии по разрешениям.",
-        "Har bir transplantatsiya Hindiston qonunchiligiga muvofiq amalga oshiriladi. IndiaMD donorni tekshirish, yuridik hujjatlar va ruxsat komissiyasi tasdig‘ini olishda yordam beradi."
+    "Every transplant follows applicable Indian government regulations. IndiaMD assists with donor evaluation coordination, legal documentation, and the required authorization process.": [
+        "Каждая трансплантация проводится в соответствии с применимыми правилами правительства Индии. IndiaMD помогает с организацией обследования донора, юридическими документами и необходимой процедурой получения разрешения.",
+        "Har bir transplantatsiya Hindiston hukumatining amaldagi qoidalariga muvofiq o‘tkaziladi. IndiaMD donorni tekshirishni muvofiqlashtirish, yuridik hujjatlar va zarur ruxsat olish jarayonida yordam beradi."
     ],
     "Why Get a Liver Transplant in India?": [
         "Почему стоит сделать трансплантацию печени в Индии?",
@@ -537,336 +595,412 @@ window.I18N_EXTRA = Object.assign(window.I18N_EXTRA || {}, {
         "Стоимость трансплантации печени в Индии",
         "Hindistonda jigar transplantatsiyasi narxi"
     ],
-    "Take the First Step Towards a Healthy Liver": [
-        "Сделайте первый шаг к здоровой печени",
-        "Sog‘lom jigar sari birinchi qadamni qo‘ying"
+    "Start Your Liver Transplant Journey Today": [
+        "Начните путь к трансплантации печени сегодня",
+        "Jigar transplantatsiyasi yo‘lingizni bugun boshlang"
     ],
-    "Share your reports and get a free transplant surgeon opinion, donor guidance and a transparent cost estimate.": [
-        "Отправьте документы и получите бесплатное заключение хирурга-трансплантолога, рекомендации по донору и прозрачный расчёт стоимости.",
-        "Hujjatlaringizni yuboring va transplantatsiya jarrohining bepul xulosasi, donor bo‘yicha tavsiyalar va shaffof narx hisob-kitobini oling."
+    "A New Beginning Starts with the Right Care.": [
+        "Новая глава начинается с правильного лечения.",
+        "Yangi boshlanish to‘g‘ri davolanishdan boshlanadi."
+    ],
+    "Share your medical reports to receive a specialist opinion, guidance on donor options, and a personalized treatment cost estimate in India.": [
+        "Отправьте медицинские документы, чтобы получить мнение специалиста, рекомендации по вариантам донорства и персональную оценку стоимости лечения в Индии.",
+        "Tibbiy hujjatlaringizni yuboring va Hindistonda mutaxassis xulosasi, donorlik variantlari bo‘yicha yo‘l-yo‘riq hamda shaxsiy davolanish narxi hisobini oling."
     ],
     "Kidney Transplant in India | IndiaMD": [
         "Трансплантация почки в Индии | IndiaMD",
         "Hindistonda buyrak transplantatsiyasi | IndiaMD"
     ],
-    "Robotic & laparoscopic options": [
-        "Роботизированные и лапароскопические методы",
-        "Robotik va laparoskopik usullar"
+    "Robotic & Laparoscopic Surgery Options": [
+        "Варианты роботизированной и лапароскопической хирургии",
+        "Robotik va laparoskopik jarrohlik usullari"
     ],
-    "ABO-incompatible transplants available": [
-        "Возможна пересадка при несовместимости по группе крови",
-        "Qon guruhi mos kelmaganda ham transplantatsiya mumkin"
+    "ABO-Incompatible Transplant Options": [
+        "Варианты трансплантации при несовместимости по группе крови",
+        "Qon guruhi mos kelmagandagi transplantatsiya imkoniyatlari"
     ],
-    "Weeks Stay in India": [
-        "Недель пребывания в Индии",
-        "Hafta Hindistonda"
+    "7-10 Days": [
+        "7–10 дней",
+        "7–10 kun"
     ],
-    "Chronic kidney disease (stage 5) or kidney failure": [
-        "Хроническая болезнь почек 5-й стадии или почечная недостаточность",
-        "Surunkali buyrak kasalligi (5-bosqich) yoki buyrak yetishmovchiligi"
-    ],
-    "Patients currently on dialysis": [
-        "Пациенты, находящиеся на диализе",
-        "Hozirda dializda bo‘lgan bemorlar"
-    ],
-    "Kidney damage from diabetes or high blood pressure": [
-        "Поражение почек из-за диабета или высокого давления",
-        "Qandli diabet yoki yuqori qon bosimi tufayli buyrak shikastlanishi"
-    ],
-    "Polycystic kidney disease or glomerulonephritis": [
-        "Поликистоз почек или гломерулонефрит",
-        "Buyrak polikistozi yoki glomerulonefrit"
-    ],
-    "Life Without Dialysis": [
-        "Жизнь без диализа",
-        "Dializsiz hayot"
-    ],
-    "A working transplant frees you from regular dialysis sessions.": [
-        "Работающая пересаженная почка освобождает от регулярных сеансов диализа.",
-        "Ishlayotgan ko‘chirilgan buyrak sizni muntazam dializ seanslaridan ozod qiladi."
-    ],
-    "Experienced Nephrology & Transplant Teams": [
-        "Опытные нефрологи и трансплантологи",
-        "Tajribali nefrologlar va transplantologlar"
-    ],
-    "Specialists who perform hundreds of kidney transplants every year.": [
-        "Специалисты, выполняющие сотни пересадок почки ежегодно.",
-        "Har yili yuzlab buyrak transplantatsiyalarini bajaradigan mutaxassislar."
-    ],
-    "ABO-Incompatible Transplants": [
-        "Пересадка при несовместимости групп крови",
-        "Qon guruhi mos kelmagan transplantatsiya"
-    ],
-    "Advanced protocols allow transplants even when blood groups don’t match.": [
-        "Современные протоколы позволяют провести пересадку даже при несовпадении групп крови.",
-        "Zamonaviy protokollar qon guruhlari mos kelmaganda ham transplantatsiya qilish imkonini beradi."
-    ],
-    "Keyhole Donor Surgery": [
-        "Лапароскопическая операция донору",
-        "Donor uchun laparoskopik operatsiya"
-    ],
-    "Laparoscopic or robotic donor surgery means less pain and a faster recovery.": [
-        "Лапароскопическая или роботизированная операция донору — меньше боли и быстрее восстановление.",
-        "Donorga laparoskopik yoki robotik operatsiya — kamroq og‘riq va tezroq tiklanish."
-    ],
-    "Send your kidney function tests, dialysis history and scans for a free review.": [
-        "Отправьте анализы функции почек, историю диализа и снимки для бесплатной оценки.",
-        "Bepul baholash uchun buyrak tahlillari, dializ tarixi va tasvirlarni yuboring."
-    ],
-    "Blood group, tissue matching (HLA) and health checks for the family donor.": [
-        "Проверка группы крови, тканевой совместимости (HLA) и здоровья донора из семьи.",
-        "Oilaviy donor uchun qon guruhi, to‘qima mosligi (HLA) va sog‘liq tekshiruvlari."
-    ],
-    "The donor kidney is removed by keyhole surgery and transplanted in about 3–4 hours.": [
-        "Почку донора извлекают лапароскопически и пересаживают примерно за 3–4 часа.",
-        "Donor buyragi laparoskopik usulda olinadi va taxminan 3–4 soatda ko‘chirib o‘tkaziladi."
-    ],
-    "4–5 days": [
-        "4–5 дней",
-        "4–5 kun"
-    ],
-    "4–6 weeks": [
+    "4-6 Weeks": [
         "4–6 недель",
         "4–6 hafta"
     ],
-    "Routine pre-surgery tests": [
-        "Стандартные предоперационные анализы",
-        "Operatsiyadan oldingi odatiy tahlillar"
+    "Donor Transplant Options": [
+        "Варианты трансплантации от донора",
+        "Donor transplantatsiyasi variantlari"
     ],
-    "Who can donate a kidney?": [
-        "Кто может стать донором почки?",
-        "Kim buyrak donori bo‘lishi mumkin?"
-    ],
-    "A healthy close family member, usually aged 18–65, after medical evaluation. Documents proving the relationship are required by Indian law.": [
-        "Здоровый близкий родственник, обычно 18–65 лет, после медицинского обследования. По закону Индии требуются документы, подтверждающие родство.",
-        "Tibbiy tekshiruvdan so‘ng, odatda 18–65 yoshdagi sog‘lom yaqin qarindosh. Hindiston qonuniga ko‘ra qarindoshlikni tasdiqlovchi hujjatlar talab qilinadi."
-    ],
-    "Can the donor live normally with one kidney?": [
-        "Может ли донор нормально жить с одной почкой?",
-        "Donor bitta buyrak bilan odatiy hayot kechira oladimi?"
-    ],
-    "Yes. Most donors return to work in 2–4 weeks and live a normal, healthy life.": [
-        "Да. Большинство доноров возвращаются к работе через 2–4 недели и живут обычной здоровой жизнью.",
-        "Ha. Ko‘pchilik donorlar 2–4 hafta ichida ishga qaytadi va odatiy, sog‘lom hayot kechiradi."
-    ],
-    "What if our blood groups don’t match?": [
-        "Что если наши группы крови не совпадают?",
-        "Agar qon guruhlarimiz mos kelmasa-chi?"
-    ],
-    "Many Indian hospitals perform ABO-incompatible transplants. Your transplant team will check whether this option is suitable for you.": [
-        "Многие больницы Индии проводят пересадки при несовместимости по группе крови. Команда трансплантологов проверит, подходит ли вам этот вариант.",
-        "Hindistonning ko‘plab shifoxonalari qon guruhi mos kelmagan transplantatsiyalarni bajaradi. Transplantatsiya jamoasi bu variant sizga mosligini tekshiradi."
-    ],
-    "Yes, lifelong immunosuppressant medicines protect the new kidney. Regular blood tests help your doctor adjust the doses.": [
-        "Да, пожизненный приём иммуносупрессантов защищает новую почку. Регулярные анализы крови помогают врачу корректировать дозы.",
-        "Ha, umrbod qabul qilinadigan immunosupressant dorilar yangi buyrakni himoya qiladi. Muntazam qon tahlillari shifokorga dozalarni moslashtirishga yordam beradi."
-    ],
-    "Kidney Transplant in India": [
-        "Трансплантация почки в Индии",
-        "Hindistonda buyrak transplantatsiyasi"
-    ],
-    "Freedom from dialysis. Get a kidney transplant at India’s top transplant centres with experienced nephrologists and transplant surgeons — and step-by-step support from IndiaMD.": [
-        "Свобода от диализа. Трансплантация почки в ведущих центрах Индии у опытных нефрологов и хирургов-трансплантологов — с пошаговой поддержкой IndiaMD.",
-        "Dializdan ozodlik. Hindistonning yetakchi markazlarida tajribali nefrologlar va transplantatsiya jarrohlari tomonidan buyrak transplantatsiyasi — IndiaMD’ning bosqichma-bosqich ko‘magi bilan."
-    ],
-    "Get Free Opinion & Cost for Kidney Transplant": [
-        "Бесплатное заключение и стоимость трансплантации почки",
-        "Buyrak transplantatsiyasi bo‘yicha bepul xulosa va narx"
+    "A new lease on life beyond dialysis. Explore kidney transplant options in India with experienced nephrologists, skilled transplant surgeons, and advanced hospital facilities. IndiaMD coordinates your treatment journey with personalized support at every step.": [
+        "Новая жизнь за пределами диализа. Узнайте о трансплантации почки в Индии у опытных нефрологов и хирургов-трансплантологов в современных больницах. IndiaMD обеспечит персональную поддержку на каждом этапе лечения.",
+        "Dializdan tashqaridagi yangi hayot. Hindistonda tajribali nefrologlar va malakali transplantatsiya jarrohlari, zamonaviy shifoxonalarda buyrak transplantatsiyasi imkoniyatlari bilan tanishing. IndiaMD davolanishning har bir bosqichida shaxsiy ko‘mak beradi."
     ],
     "What Is a Kidney Transplant?": [
         "Что такое трансплантация почки?",
         "Buyrak transplantatsiyasi nima?"
     ],
-    "A kidney transplant places a healthy kidney from a donor into a patient whose kidneys have failed. It is the best long-term treatment for end-stage kidney disease, offering a better quality of life and longer survival than dialysis.": [
-        "При трансплантации почки пациенту с почечной недостаточностью пересаживают здоровую почку донора. Это лучший долгосрочный метод лечения терминальной стадии болезни почек: он обеспечивает более высокое качество жизни и большую продолжительность жизни, чем диализ.",
-        "Buyrak transplantatsiyasida buyraklari ishlamay qolgan bemorga donorning sog‘lom buyragi ko‘chirib o‘tkaziladi. Bu buyrak kasalligining so‘nggi bosqichi uchun eng yaxshi uzoq muddatli davo bo‘lib, dializga nisbatan yuqori hayot sifati va uzoqroq umr beradi."
+    "A kidney transplant is a surgical procedure in which a healthy kidney from a donor is placed into a patient whose kidneys are no longer functioning adequately. For eligible patients with end-stage kidney disease, transplantation can offer an alternative to long-term dialysis and improve quality of life.": [
+        "Трансплантация почки — это операция, при которой здоровую донорскую почку пересаживают пациенту, чьи почки больше не справляются со своей функцией. Для подходящих пациентов с терминальной стадией болезни почек трансплантация может стать альтернативой длительному диализу и улучшить качество жизни.",
+        "Buyrak transplantatsiyasi — buyraklari yetarli ishlamayotgan bemorga donorning sog‘lom buyragi ko‘chirib o‘tkaziladigan jarrohlik amaliyoti. Buyrak kasalligining so‘nggi bosqichidagi mos bemorlar uchun transplantatsiya uzoq muddatli dializga muqobil bo‘lib, hayot sifatini yaxshilashi mumkin."
     ],
-    "Most transplants in India are from living related donors. A person can live a normal, healthy life with one kidney. Donor kidneys are often removed using keyhole (laparoscopic) surgery for faster recovery.": [
-        "В Индии большинство пересадок проводится от живых родственных доноров. С одной почкой можно жить нормальной здоровой жизнью. Почку у донора часто удаляют лапароскопически, что ускоряет восстановление.",
-        "Hindistonda ko‘pchilik transplantatsiyalar tirik qarindosh donorlardan amalga oshiriladi. Inson bitta buyrak bilan ham odatiy, sog‘lom hayot kechira oladi. Donor buyragi ko‘pincha tez tiklanish uchun laparoskopik usulda olinadi."
+    "Many kidney transplants in India involve living donors, often eligible family members. Donor kidneys can be retrieved using minimally invasive laparoscopic techniques, where clinically suitable, to support recovery.": [
+        "В Индии многие трансплантации почки проводятся от живых доноров, часто подходящих членов семьи. Если это допустимо по медицинским показаниям, почку у донора могут извлечь лапароскопическим методом с минимальным вмешательством, чтобы облегчить восстановление.",
+        "Hindistonda ko‘plab buyrak transplantatsiyalari tirik donorlardan, ko‘pincha mos keladigan oila a’zolaridan amalga oshiriladi. Tibbiy jihatdan ma’qul bo‘lsa, tiklanishni yengillashtirish uchun donor buyragi kam invaziv laparoskopik usulda olinishi mumkin."
     ],
-    "Benefits of a Kidney Transplant in India": [
-        "Преимущества трансплантации почки в Индии",
-        "Hindistonda buyrak transplantatsiyasining afzalliklari"
+    "Chronic kidney disease (Stage 5) or end-stage kidney failure": [
+        "Хроническая болезнь почек (5-я стадия) или терминальная почечная недостаточность",
+        "Surunkali buyrak kasalligi (5-bosqich) yoki buyrak yetishmovchiligining so‘nggi bosqichi"
+    ],
+    "Patients currently undergoing dialysis": [
+        "Пациенты, проходящие диализ",
+        "Hozirda dializ olayotgan bemorlar"
+    ],
+    "Kidney damage caused by diabetes or high blood pressure": [
+        "Поражение почек, вызванное диабетом или высоким артериальным давлением",
+        "Qandli diabet yoki yuqori qon bosimi sababli buyrak shikastlanishi"
+    ],
+    "Polycystic kidney disease or glomerulonephritis": [
+        "Поликистоз почек или гломерулонефрит",
+        "Buyrak polikistozi yoki glomerulonefrit"
+    ],
+    "Note: Transplant suitability and donor eligibility are determined through specialist evaluation and applicable medical and legal approvals.": [
+        "Примечание: возможность трансплантации и пригодность донора определяются специалистами после обследования и получения необходимых медицинских и юридических разрешений.",
+        "Eslatma: transplantatsiya va donorning mosligi mutaxassislar ko‘rigi hamda tegishli tibbiy va huquqiy ruxsatlar asosida aniqlanadi."
+    ],
+    "Why Get a Kidney Transplant in India?": [
+        "Почему стоит сделать трансплантацию почки в Индии?",
+        "Nima uchun Hindistonda buyrak transplantatsiyasini tanlash kerak?"
+    ],
+    "Access experienced kidney transplant surgeons and multidisciplinary specialists at leading Indian hospitals.": [
+        "Обратитесь к опытным хирургам по трансплантации почки и специалистам разных направлений в ведущих больницах Индии.",
+        "Hindistonning yetakchi shifoxonalarida tajribali buyrak transplantatsiyasi jarrohlari va turli yo‘nalish mutaxassislariga murojaat qiling."
+    ],
+    "Freedom from Regular Dialysis": [
+        "Свобода от регулярного диализа",
+        "Muntazam dializdan ozod bo‘lish"
+    ],
+    "A successful transplant can reduce or eliminate the need for ongoing dialysis.": [
+        "Успешная трансплантация может снизить или полностью устранить необходимость продолжать диализ.",
+        "Muvaffaqiyatli transplantatsiya davomli dializga ehtiyojni kamaytirishi yoki butunlay bartaraf etishi mumkin."
+    ],
+    "Experienced Nephrology & Transplant Teams": [
+        "Опытные команды нефрологов и трансплантологов",
+        "Tajribali nefrologiya va transplantatsiya jamoalari"
+    ],
+    "Access specialists experienced in managing complex kidney transplant cases.": [
+        "Получите помощь специалистов с опытом ведения сложных случаев трансплантации почки.",
+        "Buyrak transplantatsiyasining murakkab holatlarini davolash tajribasiga ega mutaxassislarga murojaat qiling."
+    ],
+    "Explore transplant possibilities even when donor and recipient blood groups differ, subject to medical suitability.": [
+        "Узнайте о возможности трансплантации даже при несовпадении групп крови донора и реципиента, если это подходит по медицинским показаниям.",
+        "Tibbiy jihatdan mos bo‘lsa, donor va retsipiyentning qon guruhlari farq qilganda ham transplantatsiya imkoniyatlarini ko‘rib chiqing."
+    ],
+    "Minimally Invasive Donor Surgery": [
+        "Малоинвазивная операция для донора",
+        "Donor uchun kam invaziv jarrohlik"
+    ],
+    "Laparoscopic donor procedures may involve smaller incisions and support recovery.": [
+        "Лапароскопическая операция у донора может выполняться через небольшие разрезы и способствовать восстановлению.",
+        "Donorda laparoskopik amaliyot kichikroq kesmalar bilan bajarilib, tiklanishga yordam berishi mumkin."
+    ],
+    "Guidance with donor evaluation, documentation, and required transplant approvals.": [
+        "Помощь с обследованием донора, документами и необходимыми разрешениями на трансплантацию.",
+        "Donorni tekshirish, hujjatlarni rasmiylashtirish va transplantatsiya uchun zarur ruxsatlarni olishda yordam."
+    ],
+    "Explore advanced kidney transplant care at competitive treatment costs in India.": [
+        "Узнайте о современных методах трансплантации почки в Индии по конкурентоспособной стоимости.",
+        "Hindistonda raqobatbardosh narxlarda buyrak transplantatsiyasining ilg‘or usullari bilan tanishing."
+    ],
+    "A clear, step-by-step plan from your first inquiry to recovery at home.": [
+        "Понятный пошаговый план — от первого обращения до восстановления дома.",
+        "Birinchi murojaatdan uyda tiklanishgacha aniq, bosqichma-bosqich reja."
+    ],
+    "Submit kidney function tests, dialysis records, medical history, and scans for specialist review.": [
+        "Отправьте анализы функции почек, записи о диализе, историю болезни и снимки для оценки специалистом.",
+        "Mutaxassis ko‘rib chiqishi uchun buyrak faoliyati tahlillari, dializ qaydlari, kasallik tarixi va tasvirlarni yuboring."
+    ],
+    "Complete blood group matching, HLA tissue typing, and medical assessments to determine donor suitability.": [
+        "Пройдите подбор по группе крови, HLA-типирование тканей и медицинское обследование для оценки пригодности донора.",
+        "Donor mosligini aniqlash uchun qon guruhi mosligi, HLA to‘qima tiplash va tibbiy baholashdan o‘ting."
+    ],
+    "Receive assistance with documentation and the required authorization process under Indian transplant regulations.": [
+        "Получите помощь с документами и необходимой процедурой получения разрешения согласно правилам Индии о трансплантации.",
+        "Hindistonning transplantatsiya qoidalariga muvofiq hujjatlar va zarur ruxsat olish jarayonida yordam oling."
+    ],
+    "The donor kidney is retrieved and transplanted by the surgical team. Laparoscopic donor surgery may be performed where suitable.": [
+        "Хирургическая команда извлекает донорскую почку и выполняет трансплантацию. Если это подходит по медицинским показаниям, донорскую операцию проводят лапароскопически.",
+        "Jarrohlik jamoasi donor buyragini olib, transplantatsiya qiladi. Tibbiy jihatdan mos bo‘lsa, donor operatsiyasi laparoskopik usulda bajarilishi mumkin."
+    ],
+    "Receive post-transplant monitoring in India, followed by ongoing medical guidance and follow-up coordination after returning home.": [
+        "Пройдите наблюдение после трансплантации в Индии, а после возвращения домой получайте медицинские рекомендации и помощь в координации дальнейших осмотров.",
+        "Hindistonda transplantatsiyadan keyingi kuzatuvdan o‘ting, uyga qaytgach esa tibbiy tavsiyalar va keyingi ko‘riklarni muvofiqlashtirish bo‘yicha yordam oling."
     ],
     "Kidney Transplant Cost in India": [
         "Стоимость трансплантации почки в Индии",
         "Hindistonda buyrak transplantatsiyasi narxi"
     ],
-    "Start Your Journey to Life Without Dialysis": [
-        "Начните путь к жизни без диализа",
-        "Dializsiz hayot sari yo‘lingizni boshlang"
+    "7 Days": [
+        "7 дней",
+        "7 kun"
     ],
-    "Share your reports and get a free opinion from a transplant specialist, donor guidance and a transparent cost estimate.": [
-        "Отправьте документы и получите бесплатное заключение специалиста по трансплантации, рекомендации по донору и прозрачный расчёт стоимости.",
-        "Hujjatlaringizni yuboring va transplantatsiya mutaxassisining bepul xulosasi, donor bo‘yicha tavsiyalar va shaffof narx hisob-kitobini oling."
+    "4 Days": [
+        "4 дня",
+        "4 kun"
+    ],
+    "Who can donate a kidney?": [
+        "Кто может стать донором почки?",
+        "Kim buyrak donori bo‘lishi mumkin?"
+    ],
+    "A healthy individual may be considered for kidney donation after medical evaluation. Donor eligibility and approval depend on compatibility, health status, and applicable Indian transplant regulations.": [
+        "Здорового человека могут рассмотреть в качестве донора почки после медицинского обследования. Возможность и одобрение донорства зависят от совместимости, состояния здоровья и действующих правил Индии о трансплантации.",
+        "Sog‘lom inson tibbiy ko‘rikdan so‘ng buyrak donori sifatida ko‘rib chiqilishi mumkin. Donorlikka moslik va ruxsat muvofiqlik, sog‘liq holati hamda Hindistonda amal qiladigan transplantatsiya qoidalariga bog‘liq."
+    ],
+    "Can a family member donate a kidney?": [
+        "Может ли член семьи стать донором почки?",
+        "Oila a’zosi buyrak donori bo‘la oladimi?"
+    ],
+    "Yes. An eligible family member can be considered for living donor transplantation, subject to medical suitability and required legal approvals.": [
+        "Да. Подходящего по состоянию здоровья члена семьи могут рассмотреть в качестве живого донора при условии медицинской пригодности и получения необходимых разрешений.",
+        "Ha. Tibbiy jihatdan mos oila a’zosi zarur qonuniy ruxsatlar olingan taqdirda tirik donor sifatida ko‘rib chiqilishi mumkin."
+    ],
+    "How long does recovery take after a kidney transplant?": [
+        "Сколько длится восстановление после трансплантации почки?",
+        "Buyrak transplantatsiyasidan keyin tiklanish qancha davom etadi?"
+    ],
+    "Hospital recovery usually takes around 7–10 days, but complete recovery varies. Your transplant team will guide you on activity, medication, and follow-up care.": [
+        "Восстановление в больнице обычно занимает около 7–10 дней, но полное восстановление проходит по-разному. Команда трансплантологов даст рекомендации по активности, лекарствам и дальнейшему наблюдению.",
+        "Shifoxonadagi tiklanish odatda 7–10 kun davom etadi, ammo to‘liq tiklanish muddati har kimda turlicha. Transplantatsiya jamoasi faollik, dorilar va keyingi kuzatuv bo‘yicha yo‘l-yo‘riq beradi."
+    ],
+    "How long do I need to stay in India for a kidney transplant?": [
+        "Сколько времени нужно оставаться в Индии для трансплантации почки?",
+        "Buyrak transplantatsiyasi uchun Hindistonda qancha vaqt qolishim kerak?"
+    ],
+    "International patients may need approximately 4–6 weeks in India, depending on recovery, medical monitoring, and follow-up requirements.": [
+        "Иностранным пациентам может потребоваться около 4–6 недель в Индии в зависимости от восстановления, медицинского наблюдения и необходимости контрольных осмотров.",
+        "Xorijiy bemorlarga tiklanish, tibbiy kuzatuv va keyingi ko‘riklar zaruratiga qarab Hindistonda taxminan 4–6 hafta qolish kerak bo‘lishi mumkin."
+    ],
+    "Will I need medication after a kidney transplant?": [
+        "Понадобятся ли лекарства после трансплантации почки?",
+        "Buyrak transplantatsiyasidan keyin dori qabul qilishim kerakmi?"
+    ],
+    "Yes. Kidney transplant recipients generally need lifelong immunosuppressant medicines to prevent organ rejection, along with regular medical check-ups.": [
+        "Да. Реципиентам почки обычно необходимо пожизненно принимать иммуносупрессивные препараты для профилактики отторжения органа и регулярно проходить медицинские осмотры.",
+        "Ha. Buyrak transplantatsiyasini olgan bemorlar odatda a’zo rad etilishining oldini olish uchun umrbod immunosupressiv dorilar qabul qilishi va muntazam tibbiy ko‘rikdan o‘tishi kerak."
+    ],
+    "Start Your Kidney Transplant Journey Today": [
+        "Начните путь к трансплантации почки сегодня",
+        "Buyrak transplantatsiyasi yo‘lingizni bugun boshlang"
+    ],
+    "Take the First Step Towards Life Beyond Dialysis.": [
+        "Сделайте первый шаг к жизни без диализа.",
+        "Dializsiz hayot sari ilk qadamni qo‘ying."
+    ],
+    "Share your medical reports and receive a specialist opinion, guidance on donor options, and a personalized treatment cost estimate in India.": [
+        "Отправьте медицинские документы, чтобы получить мнение специалиста, рекомендации по вариантам донорства и персональную оценку стоимости лечения в Индии.",
+        "Tibbiy hujjatlaringizni yuboring va Hindistonda mutaxassis xulosasi, donorlik variantlari bo‘yicha yo‘l-yo‘riq hamda shaxsiy davolanish narxi hisobini oling."
     ],
     "Robotic Prostate Surgery in India | IndiaMD": [
         "Роботизированная операция на простате в Индии | IndiaMD",
         "Hindistonda prostatada robotik operatsiya | IndiaMD"
     ],
-    "Advanced da Vinci robotic systems": [
+    "Robotic Prostate Surgery": [
+        "Роботизированная операция на простате",
+        "Prostatada robotik operatsiya"
+    ],
+    "Advanced da Vinci Robotic Systems": [
         "Современные роботизированные системы da Vinci",
         "Zamonaviy da Vinci robotik tizimlari"
     ],
-    "Small incisions, faster recovery": [
-        "Маленькие разрезы, быстрое восстановление",
-        "Kichik kesmalar, tez tiklanish"
+    "Minimally Invasive Surgical Approach": [
+        "Малоинвазивный хирургический подход",
+        "Kam invaziv jarrohlik usuli"
+    ],
+    "Minimally Invasive": [
+        "Малоинвазивный",
+        "Kam invaziv"
     ],
     "Small Keyhole Incisions": [
-        "Небольших проколов",
-        "Kichik teshikcha kesma"
+        "Небольшие разрезы",
+        "Kichik kesmalar"
     ],
-    "Localised prostate cancer": [
-        "Локализованный рак простаты",
-        "Mahalliy prostata saratoni"
+    "Surgical Approach": [
+        "Хирургический подход",
+        "Jarrohlik usuli"
     ],
-    "Raised PSA with a confirmed biopsy diagnosis": [
-        "Повышенный ПСА с подтверждённым биопсией диагнозом",
-        "Biopsiya bilan tasdiqlangan yuqori PSA"
-    ],
-    "Enlarged prostate (BPH) not responding to medicines": [
-        "Аденома простаты (ДГПЖ), не поддающаяся лечению лекарствами",
-        "Dorilar yordam bermayotgan prostata adenomasi"
-    ],
-    "Men who want a nerve-sparing, minimally invasive option": [
-        "Мужчины, которым нужен нервосберегающий малоинвазивный метод",
-        "Nervlarni saqlovchi, kam invaziv usulni xohlovchi erkaklar"
-    ],
-    "Magnified 3D Vision": [
-        "Увеличенное 3D-изображение",
-        "Kattalashtirilgan 3D ko‘rinish"
-    ],
-    "High-definition, magnified view for accurate removal of the prostate.": [
-        "Чёткое увеличенное изображение для точного удаления простаты.",
-        "Prostatani aniq olib tashlash uchun yuqori aniqlikdagi kattalashtirilgan ko‘rinish."
-    ],
-    "Nerve-Sparing Technique": [
-        "Нервосберегающая техника",
-        "Nervlarni saqlovchi usul"
-    ],
-    "Helps preserve urinary control and sexual function.": [
-        "Помогает сохранить контроль мочеиспускания и сексуальную функцию.",
-        "Siydikni nazorat qilish va jinsiy funksiyani saqlashga yordam beradi."
-    ],
-    "Small keyhole incisions mean less bleeding and minimal scarring.": [
-        "Небольшие проколы — меньше кровотечения и минимальные рубцы.",
-        "Kichik teshikcha kesmalar — kamroq qon ketish va minimal chandiq."
-    ],
-    "Most patients go home in 2–3 days and resume light activity within 2 weeks.": [
-        "Большинство пациентов выписываются через 2–3 дня и возвращаются к лёгкой активности в течение 2 недель.",
-        "Ko‘pchilik bemorlar 2–3 kunda uyga chiqadi va 2 hafta ichida yengil faoliyatga qaytadi."
-    ],
-    "Excellent Cancer Control": [
-        "Эффективный контроль рака",
-        "Saratonni samarali nazorat qilish"
-    ],
-    "Precise removal with good long-term cancer outcomes for localised disease.": [
-        "Точное удаление с хорошими долгосрочными результатами при локализованном раке.",
-        "Mahalliy kasallikda yaxshi uzoq muddatli natijalar bilan aniq olib tashlash."
-    ],
-    "Send your PSA results, biopsy report and MRI/CT scans for a free uro-oncologist review.": [
-        "Отправьте результаты ПСА, заключение биопсии и снимки МРТ/КТ для бесплатной оценки онкоурологом.",
-        "Bepul onko-urolog baholashi uchun PSA natijalari, biopsiya xulosasi va MRT/KT tasvirlarini yuboring."
-    ],
-    "Final tests and staging scans are completed on arrival in India.": [
-        "По прибытии в Индию проводятся заключительные анализы и обследование для определения стадии.",
-        "Hindistonga kelganingizda yakuniy tahlillar va bosqichni aniqlash tekshiruvlari o‘tkaziladi."
-    ],
-    "The robotic procedure usually takes 2–3 hours under general anaesthesia.": [
-        "Роботизированная операция обычно длится 2–3 часа под общим наркозом.",
-        "Robotik operatsiya odatda umumiy behushlik ostida 2–3 soat davom etadi."
-    ],
-    "Catheter removal in about 7–10 days, then PSA follow-up from home.": [
-        "Катетер снимают примерно через 7–10 дней, затем контроль ПСА из дома.",
-        "Kateter taxminan 7–10 kunda olinadi, so‘ng uyda PSA kuzatuvi davom etadi."
-    ],
-    "Robotic Radical Prostatectomy": [
-        "Роботизированная радикальная простатэктомия",
-        "Robotik radikal prostatektomiya"
-    ],
-    "2–3 days": [
+    "2-3 Days": [
         "2–3 дня",
         "2–3 kun"
     ],
-    "10–14 days": [
+    "10-14 Days": [
         "10–14 дней",
         "10–14 kun"
     ],
-    "Robotic system & consumables": [
-        "Робот-система и расходные материалы",
-        "Robotik tizim va sarf materiallari"
+    "3-4 Days": [
+        "3–4 дня",
+        "3–4 kun"
     ],
-    "Is robotic prostate surgery better than open surgery?": [
-        "Лучше ли роботизированная операция, чем открытая?",
-        "Robotik operatsiya ochiq operatsiyadan yaxshiroqmi?"
-    ],
-    "For most patients it means less blood loss, less pain, a shorter hospital stay and faster recovery, with similar cancer control.": [
-        "Для большинства пациентов это меньшая кровопотеря, меньше боли, более короткое пребывание в больнице и быстрое восстановление при сопоставимом контроле рака.",
-        "Ko‘pchilik bemorlar uchun bu kamroq qon yo‘qotish, kamroq og‘riq, shifoxonada qisqaroq bo‘lish va tezroq tiklanishni anglatadi, saraton nazorati esa o‘xshash."
-    ],
-    "Will I have urinary control after surgery?": [
-        "Сохранится ли контроль мочеиспускания после операции?",
-        "Operatsiyadan keyin siydikni nazorat qila olamanmi?"
-    ],
-    "Most men regain urinary control gradually over a few weeks to months. Pelvic floor exercises help speed this up.": [
-        "Большинство мужчин постепенно восстанавливают контроль в течение нескольких недель или месяцев. Упражнения для мышц тазового дна ускоряют этот процесс.",
-        "Ko‘pchilik erkaklar bir necha hafta yoki oy ichida nazoratni asta-sekin tiklaydi. Chanoq tubi mushaklari uchun mashqlar bu jarayonni tezlashtiradi."
-    ],
-    "How long will I stay in India?": [
-        "Сколько я пробуду в Индии?",
-        "Hindistonda qancha qolaman?"
-    ],
-    "Usually about 10–14 days, including tests, surgery and catheter removal.": [
-        "Обычно около 10–14 дней, включая обследование, операцию и снятие катетера.",
-        "Odatda taxminan 10–14 kun, jumladan tekshiruvlar, operatsiya va kateterni olib tashlash."
-    ],
-    "Which reports should I share?": [
-        "Какие документы нужно отправить?",
-        "Qaysi hujjatlarni yuborishim kerak?"
-    ],
-    "Your PSA results, biopsy report and any MRI, CT or bone scan reports help our specialists give an accurate opinion.": [
-        "Результаты ПСА, заключение биопсии и любые снимки МРТ, КТ или сцинтиграфии костей помогут нашим специалистам дать точное заключение.",
-        "PSA natijalari, biopsiya xulosasi va MRT, KT yoki suyak skanerlash natijalari mutaxassislarimizga aniq xulosa berishga yordam beradi."
-    ],
-    "Robotic Prostate Surgery in India": [
-        "Роботизированная операция на простате в Индии",
-        "Hindistonda prostatada robotik operatsiya"
-    ],
-    "Precise, minimally invasive treatment for prostate cancer and enlarged prostate. Get robotic surgery by experienced uro-oncologists at leading Indian hospitals, coordinated end-to-end by IndiaMD.": [
-        "Точное малоинвазивное лечение рака и аденомы простаты. Роботизированные операции у опытных онкоурологов в ведущих больницах Индии под полной координацией IndiaMD.",
-        "Prostata saratoni va prostata kattalashishini aniq, kam invaziv davolash. Hindistonning yetakchi shifoxonalarida tajribali onko-urologlar tomonidan robotik operatsiya — IndiaMD tomonidan boshidan oxirigacha muvofiqlashtiriladi."
-    ],
-    "Get Free Opinion & Cost for Robotic Prostate Surgery": [
-        "Бесплатное заключение и стоимость роботизированной операции на простате",
-        "Prostatada robotik operatsiya bo‘yicha bepul xulosa va narx"
+    "Advanced, minimally invasive surgical care for prostate cancer and selected prostate conditions. Explore robotic-assisted procedures with experienced urologists and uro-oncologists at leading Indian hospitals, with personalized treatment coordination and support from IndiaMD.": [
+        "Современное малоинвазивное хирургическое лечение рака простаты и отдельных заболеваний предстательной железы. Роботизированные операции проводят опытные урологи и онкоурологи ведущих больниц Индии; IndiaMD координирует лечение и обеспечивает персональную поддержку.",
+        "Prostata saratoni va ayrim prostata kasalliklarini zamonaviy, kam invaziv jarrohlik usulida davolash. Hindistonning yetakchi shifoxonalarida tajribali urologlar va onko-urologlar robot yordamidagi amaliyotlarni bajaradi; IndiaMD davolanishni muvofiqlashtirib, shaxsiy ko‘mak beradi."
     ],
     "What Is Robotic Prostate Surgery?": [
         "Что такое роботизированная операция на простате?",
         "Prostatada robotik operatsiya nima?"
     ],
-    "Robotic prostatectomy is a minimally invasive operation to remove the prostate, most commonly to treat localised prostate cancer. The surgeon controls robotic instruments through a few small incisions, with a magnified 3D view of the surgical area.": [
-        "Роботизированная простатэктомия — малоинвазивная операция по удалению простаты, чаще всего при локализованном раке простаты. Хирург управляет роботизированными инструментами через несколько небольших проколов, видя операционное поле в увеличенном 3D-изображении.",
-        "Robotik prostatektomiya — prostatani olib tashlash uchun kam invaziv operatsiya bo‘lib, ko‘pincha mahalliy prostata saratonini davolashda qo‘llaniladi. Jarroh bir nechta kichik kesmalar orqali robotik asboblarni boshqaradi va operatsiya sohasini kattalashtirilgan 3D tasvirda ko‘radi."
+    "Robotic prostate surgery is a minimally invasive procedure commonly used to treat localized prostate cancer. The surgeon controls robotic instruments through small incisions, using a magnified 3D view for enhanced precision and control.": [
+        "Роботизированная операция на простате — это малоинвазивная процедура, которую часто применяют для лечения локализованного рака простаты. Хирург управляет роботизированными инструментами через небольшие разрезы, используя увеличенное 3D-изображение для большей точности и контроля.",
+        "Prostatada robotik operatsiya — mahalliy prostata saratonini davolashda keng qo‘llanadigan kam invaziv amaliyot. Jarroh kattalashtirilgan 3D tasvir yordamida robotik asboblarni kichik kesmalar orqali boshqarib, yuqori aniqlik va nazoratni ta’minlaydi."
     ],
-    "This precision helps protect the nerves and muscles that control urinary continence and sexual function, while reducing blood loss and hospital stay.": [
-        "Такая точность помогает сохранить нервы и мышцы, отвечающие за удержание мочи и сексуальную функцию, а также снижает кровопотерю и сокращает пребывание в больнице.",
-        "Bunday aniqlik siydikni ushlab turish va jinsiy funksiyani boshqaradigan nerv va mushaklarni saqlashga yordam beradi, shuningdek qon yo‘qotish va shifoxonada bo‘lish muddatini kamaytiradi."
+    "This approach can help minimize blood loss and tissue damage while supporting faster recovery. In suitable cases, nerve-sparing techniques may help preserve urinary continence and sexual function.": [
+        "Этот подход может помочь уменьшить кровопотерю и повреждение тканей, способствуя более быстрому восстановлению. В подходящих случаях нервосберегающая техника может помочь сохранить контроль мочеиспускания и сексуальную функцию.",
+        "Bu usul qon yo‘qotish va to‘qimalar shikastlanishini kamaytirib, tezroq tiklanishga yordam berishi mumkin. Mos holatlarda nervlarni saqlovchi usullar siydikni tutib turish va jinsiy funksiyani saqlashga ko‘maklashishi mumkin."
+    ],
+    "Men diagnosed with localized prostate cancer": [
+        "Мужчины с диагностированным локализованным раком простаты",
+        "Mahalliy prostata saratoni tashxisi qo‘yilgan erkaklar"
+    ],
+    "Patients with a confirmed biopsy and elevated PSA levels": [
+        "Пациенты с подтверждённым биопсией диагнозом и повышенным уровнем ПСА",
+        "Biopsiya bilan tasdiqlangan tashxis va PSA darajasi yuqori bo‘lgan bemorlar"
+    ],
+    "Men advised to undergo radical prostatectomy": [
+        "Мужчины, которым рекомендована радикальная простатэктомия",
+        "Radikal prostatektomiya tavsiya qilingan erkaklar"
+    ],
+    "Suitable patients who may benefit from a minimally invasive, nerve-sparing surgical approach": [
+        "Пациенты, которым может подойти малоинвазивный нервосберегающий хирургический подход",
+        "Kam invaziv, nervlarni saqlovchi jarrohlik usulidan foyda ko‘rishi mumkin bo‘lgan bemorlar"
     ],
     "Benefits of Robotic Prostate Surgery": [
         "Преимущества роботизированной операции на простате",
         "Prostatada robotik operatsiyaning afzalliklari"
     ],
+    "Magnified 3D Vision": [
+        "Увеличенное 3D-изображение",
+        "Kattalashtirilgan 3D tasvir"
+    ],
+    "Enhanced visualization helps surgeons perform precise and controlled movements.": [
+        "Улучшенная визуализация помогает хирургам выполнять точные и контролируемые движения.",
+        "Yaxshilangan tasvir jarrohlarga aniq va nazoratli harakatlarni bajarishga yordam beradi."
+    ],
+    "Nerve-Sparing Approach": [
+        "Нервосберегающий подход",
+        "Nervlarni saqlovchi usul"
+    ],
+    "Helps preserve nerves associated with urinary continence and sexual function, where clinically possible.": [
+        "Помогает сохранить нервы, связанные с контролем мочеиспускания и сексуальной функцией, если это возможно по медицинским показаниям.",
+        "Tibbiy jihatdan mumkin bo‘lgan hollarda siydikni tutib turish va jinsiy funksiyaga aloqador nervlarni saqlashga yordam beradi."
+    ],
+    "Smaller Incisions": [
+        "Меньшие разрезы",
+        "Kichikroq kesmalar"
+    ],
+    "Minimally invasive surgery can reduce blood loss, scarring, and tissue trauma.": [
+        "Малоинвазивная операция может уменьшить кровопотерю, рубцевание и травмирование тканей.",
+        "Kam invaziv jarrohlik qon yo‘qotish, chandiqlar va to‘qimalar shikastlanishini kamaytirishi mumkin."
+    ],
+    "Many patients experience a shorter hospital stay and a quicker return to daily activities.": [
+        "Многие пациенты проводят меньше времени в больнице и быстрее возвращаются к повседневной деятельности.",
+        "Ko‘p bemorlar shifoxonada qisqaroq qoladi va kundalik faoliyatiga tezroq qaytadi."
+    ],
+    "Precise Cancer Removal": [
+        "Точное удаление опухоли",
+        "Saraton o‘chog‘ini aniq olib tashlash"
+    ],
+    "Robotic assistance supports accurate removal of the prostate and surrounding tissues as required.": [
+        "Роботизированная помощь способствует точному удалению простаты и окружающих тканей, когда это необходимо.",
+        "Robot yordami zarur hollarda prostata va uning atrofidagi to‘qimalarni aniq olib tashlashga ko‘maklashadi."
+    ],
+    "Advanced Surgical Technology": [
+        "Передовые хирургические технологии",
+        "Ilg‘or jarrohlik texnologiyalari"
+    ],
+    "Access da Vinci robotic-assisted surgery at select leading hospitals in India.": [
+        "Пройдите роботизированную операцию с системой da Vinci в отдельных ведущих больницах Индии.",
+        "Hindistonning tanlangan yetakchi shifoxonalarida da Vinci robot tizimi yordamidagi operatsiyadan foydalaning."
+    ],
+    "A clear, step-by-step plan from your first inquiry to recovery at home.": [
+        "Понятный пошаговый план — от первого обращения до восстановления дома.",
+        "Birinchi murojaatdan uyda tiklanishgacha aniq, bosqichma-bosqich reja."
+    ],
+    "Submit PSA results, prostate biopsy reports, MRI/CT scans, and medical history for specialist review.": [
+        "Отправьте результаты ПСА, заключения биопсии простаты, снимки МРТ/КТ и историю болезни для оценки специалистом.",
+        "Mutaxassis ko‘rib chiqishi uchun PSA natijalari, prostata biopsiyasi hisobotlari, MRT/KT tasvirlari va kasallik tarixini yuboring."
+    ],
+    "Receive a specialist opinion, recommended treatment approach, hospital options, and a cost estimate.": [
+        "Получите мнение специалиста, рекомендуемый метод лечения, варианты больниц и расчёт стоимости.",
+        "Mutaxassis xulosasi, tavsiya etilgan davolash usuli, shifoxona variantlari va narx hisobini oling."
+    ],
+    "Complete final investigations, staging scans, and pre-operative assessments upon arrival in India.": [
+        "По прибытии в Индию пройдите заключительные обследования, сканирование для определения стадии заболевания и предоперационную оценку.",
+        "Hindistonga kelgach, yakuniy tekshiruvlar, kasallik bosqichini aniqlash tasvirlari va operatsiyadan oldingi baholashdan o‘ting."
+    ],
+    "Undergo robotic-assisted prostate surgery performed by an experienced surgical team under general anesthesia.": [
+        "Пройдите роботизированную операцию на простате под общим наркозом, которую выполнит опытная хирургическая команда.",
+        "Tajribali jarrohlik jamoasi bajaradigan robot yordamidagi prostata operatsiyasidan umumiy behushlik ostida o‘ting."
+    ],
+    "Receive post-operative care, catheter management, and PSA follow-up guidance after returning home.": [
+        "После возвращения домой получайте послеоперационную помощь, рекомендации по уходу за катетером и дальнейшему контролю ПСА.",
+        "Uyga qaytgach, operatsiyadan keyingi yordam, kateter parvarishi va PSA nazorati bo‘yicha tavsiyalar oling."
+    ],
     "Robotic Prostate Surgery Cost in India": [
         "Стоимость роботизированной операции на простате в Индии",
         "Hindistonda prostatada robotik operatsiya narxi"
     ],
-    "Get Expert Advice on Prostate Treatment": [
-        "Получите консультацию эксперта по лечению простаты",
-        "Prostata davolash bo‘yicha mutaxassis maslahatini oling"
+    "Robotic system & consumables": [
+        "Роботизированная система и расходные материалы",
+        "Robotik tizim va sarf materiallari"
     ],
-    "Share your PSA and biopsy reports to receive a free uro-oncologist opinion and a transparent cost estimate.": [
-        "Отправьте результаты ПСА и биопсии, чтобы получить бесплатное заключение онкоуролога и прозрачный расчёт стоимости.",
-        "Bepul onko-urolog xulosasi va shaffof narx hisob-kitobini olish uchun PSA va biopsiya natijalarini yuboring."
+    "Is robotic prostate surgery better than open surgery?": [
+        "Роботизированная операция на простате лучше открытой операции?",
+        "Prostatada robotik operatsiya ochiq operatsiyadan yaxshiroqmi?"
+    ],
+    "Robotic surgery offers a minimally invasive approach with smaller incisions, potentially less blood loss, and a shorter hospital stay. Suitability and outcomes depend on the patient's condition and the surgeon's assessment.": [
+        "Роботизированная операция — это малоинвазивный подход с небольшими разрезами, потенциально меньшей кровопотерей и более коротким пребыванием в больнице. Возможность операции и её результаты зависят от состояния пациента и оценки хирурга.",
+        "Robotik operatsiya kichik kesmalar, ehtimol kamroq qon yo‘qotish va shifoxonada qisqaroq qolishni ta’minlaydigan kam invaziv usuldir. Moslik va natijalar bemorning ahvoli hamda jarroh bahosiga bog‘liq."
+    ],
+    "Will I regain urinary control after surgery?": [
+        "Восстановится ли контроль мочеиспускания после операции?",
+        "Operatsiyadan keyin siydikni tutib turish qobiliyati tiklanadimi?"
+    ],
+    "Urinary control may take time to recover. Many patients improve gradually with pelvic floor exercises and guidance from their medical team.": [
+        "Восстановление контроля мочеиспускания может занять время. У многих пациентов состояние постепенно улучшается благодаря упражнениям для мышц тазового дна и рекомендациям медицинской команды.",
+        "Siydikni tutib turish qobiliyatining tiklanishi vaqt olishi mumkin. Ko‘p bemorlarning holati chanoq tubi mashqlari va tibbiy jamoa tavsiyalari bilan asta-sekin yaxshilanadi."
+    ],
+    "How long will I need to stay in India?": [
+        "Сколько времени мне нужно будет оставаться в Индии?",
+        "Hindistonda qancha vaqt qolishim kerak?"
+    ],
+    "International patients may need approximately 10-14 days in India, depending on recovery, catheter management, and the surgeon's clearance for travel.": [
+        "Иностранным пациентам может потребоваться около 10–14 дней в Индии в зависимости от восстановления, ухода за катетером и разрешения хирурга на поездку.",
+        "Tiklanish, kateter parvarishi va jarrohning safarga ruxsatiga qarab, xorijiy bemorlarga Hindistonda taxminan 10–14 kun qolish kerak bo‘lishi mumkin."
+    ],
+    "Which medical reports should I share?": [
+        "Какие медицинские документы мне нужно отправить?",
+        "Qaysi tibbiy hujjatlarni yuborishim kerak?"
+    ],
+    "Share your PSA reports, prostate biopsy and Gleason score, MRI or other imaging scans, medical history, and current medication details.": [
+        "Отправьте результаты ПСА, заключение биопсии простаты и оценку по шкале Глисона, снимки МРТ или другие изображения, историю болезни и сведения о принимаемых лекарствах.",
+        "PSA natijalari, prostata biopsiyasi va Gleason balli, MRT yoki boshqa tasvirlar, kasallik tarixi va hozir qabul qilayotgan dorilaringiz haqidagi ma’lumotlarni yuboring."
+    ],
+    "Can robotic prostate surgery affect sexual function?": [
+        "Может ли роботизированная операция на простате повлиять на сексуальную функцию?",
+        "Prostatada robotik operatsiya jinsiy funksiyaga ta’sir qilishi mumkinmi?"
+    ],
+    "It can. The impact depends on factors such as cancer stage, nerve involvement, and whether nerve-sparing surgery is possible. Your surgeon can discuss expected outcomes based on your case.": [
+        "Да, это возможно. Последствия зависят от стадии рака, вовлечения нервов и возможности сохранить нервные пучки во время операции. Хирург обсудит ожидаемые результаты с учётом вашего случая.",
+        "Ha, ta’sir qilishi mumkin. Ta’sir saraton bosqichi, nervlarning zararlanishi va nervlarni saqlovchi operatsiya qilish imkoniyatiga bog‘liq. Jarroh holatingizga qarab kutiladigan natijalarni tushuntiradi."
+    ],
+    "Start Your Prostate Treatment Journey Today": [
+        "Начните путь к лечению простаты сегодня",
+        "Prostata davolash yo‘lingizni bugun boshlang"
+    ],
+    "Take the First Step Towards Better Prostate Health.": [
+        "Сделайте первый шаг к улучшению здоровья простаты.",
+        "Prostata salomatligini yaxshilash sari ilk qadamni qo‘ying."
+    ],
+    "Share your PSA, biopsy, and medical reports to receive a free uro-oncologist opinion and a personalized treatment cost estimate in India.": [
+        "Отправьте результаты ПСА, биопсии и медицинские документы, чтобы получить бесплатное мнение онкоуролога и персональную оценку стоимости лечения в Индии.",
+        "Hindistonda bepul onko-urolog xulosasi va shaxsiy davolanish narxi hisobini olish uchun PSA, biopsiya va tibbiy hujjatlaringizni yuboring."
     ]
 });
